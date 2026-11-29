@@ -3,8 +3,8 @@ layout: node/node--service
 title: Riksa Uji Overhead Crane
 description: Riksa uji overhead crane adalah inspeksi serta pengujian keselamatan
   crane jembatan oleh PJK3 resmi Kemenaker dalam rangka mendapatkan SIA/SILO/Suket
-  K3 dari Disnaker. Layanan inspeksi K3 seluruh Indonesia.
-para_1: Riksa uji overhead crane merupakan inspeksi dan pengujian keselamatan kepada
+  K3 daripada Disnaker. Layanan inspeksi K3 semua Indonesia.
+para_1: Riksa uji overhead crane merupakan pengecekan dan pengujian keselamatan pada
   crane jembatan yang wajib dilaksanakan dengan cara cara cara cara berkala sesuai
   Peraturan Menteri Ketenagakerjaan Nomor 8 Tahun 2020. Pengecekan ini bertujuan dalam
   rangka memastikan overhead crane beroperasi dengan cara cara cara aman dan sesuai
@@ -47,32 +47,33 @@ custom_schema:
 intro:
   name: Layanan Riksa Uji Overhead Crane Profesional
   para: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan dan Kesehatan
-    Kerja) yang telah mendapat izin resmi dari Kementerian Ketenagakerjaan RI, menyediakan
-    layanan riksa pengujian overhead crane yang komprehensif dengan cara cara cara
-    cara cara cara tim inspector bersertifikat dan alat testing yang terkalibrasi.
+    Kerja) yang telah mendapat izin resmi daripada Kementerian Ketenagakerjaan RI,
+    menyediakan layanan riksa pengujian overhead crane yang komprehensif secara cara
+    cara cara cara cara cara tim inspector bersertifikat dan alat testing yang terkalibrasi.
   subsections:
   - h3: Dasar Hukum dan Standar Keselamatan
     para: Masing-masing pengecekan riksa pengujian overhead crane yang kami lakukan
-      mengacu pada regulasi dan acuan keselamatan kerja yang berlaku pada Indonesia,
+      mengacu pada regulasi dan standar keselamatan kerja yang berlaku pada Indonesia,
       memastikan kepatuhan penuh pada peraturan pemerintah.
     subsections:
     - h4: Permenaker No. 8 Tahun 2020
       para: Peraturan Menteri Ketenagakerjaan Nomor 8 Tahun 2020 perihal Keselamatan
-        dan Kesehatan Kerja Pesawat Angkat dan Angkut mewajibkan masing-masing overhead
-        crane menjalani riksa uji berkala dalam rangka memverifikasi kelayakan operasional.
+        serta Kesehatan Kerja Pesawat Angkat serta Angkut mewajibkan masing-masing
+        overhead crane menjalani riksa uji berkala dalam rangka memverifikasi kelayakan
+        operasional.
     - h4: SNI dan Standar Internasional
-      para: Terhadap samping mengacu kepada peraturan nasional, kami juga menerapkan
+      para: Terhadap samping mengacu pada peraturan nasional, kami juga menerapkan
         kriteria SNI serta referensi internasional seperti CMAA, FEM, serta ISO dalam
         rangka menjamin kualitas pengecekan terbaik.
   - h3: Tim Inspector Bersertifikat
     para: Inspector kami mempunyai sertifikasi resmi dari Kementerian Ketenagakerjaan
-      RI dengan cara cara kualifikasi Ahli K3 Pesawat Angkat serta pengalaman bertahun-tahun
-      dalam bidang pemeriksaan crane. Masing-masing pemeriksaan dilakukan dengan cara
-      cara profesionalisme tinggi serta menghasilkan sertifikat yang diakui dengan
+      RI secara cara cara kualifikasi Ahli K3 Pesawat Angkat serta pengalaman bertahun-tahun
+      dalam bidang pemeriksaan crane. Masing-masing pemeriksaan dilakukan secara cara
+      cara profesionalisme tinggi serta menghasilkan sertifikat yang diakui secara
       cara cara nasional.
   - h3: Cakupan Layanan Nasional
     para: Kami melayani bermacam-macam jenis overhead crane meliputi single girder,
-      double girder, gantry crane, serta semi-gantry crane kepada seluruh Indonesia.
+      double girder, gantry crane, serta semi-gantry crane kepada semua Indonesia.
       Secara cara cara cara cara jaringan inspector yang luas, kami siap menjalankan
       inspeksi on-site kepada lokasi Anda.
 jenis_alat:
@@ -105,27 +106,25 @@ jenis_alat:
     lebih lanjut.
 komponen_inspeksi:
   name: Komponen yang Diperiksa
-  description: Inspeksi menyeluruh terhadap seluruh komponen keselamatan overhead
-    crane
+  description: Inspeksi menyeluruh kepada semua komponen keselamatan overhead crane
   items:
   - name: Struktur Girder
-    description: Pengecekan kondisi balok pokok, sambungan las, dan defleksi struktur
+    description: Pengecekan kondisi balok pokok, sambungan las, serta defleksi struktur
     icon: bi-box
   - name: Hoist dan Trolley
-    description: Pengecekan mekanisme pengangkat, drum, gear box, dan sistem trolley
+    description: Pengecekan mekanisme pengangkat, drum, gear box, serta sistem trolley
     icon: bi-arrows-vertical
   - name: Wire Rope dan Hook
-    description: Pemeriksaan keadaan tali kawat, diameter, keausan, serta keadaan
-      hook
+    description: Inspeksi keadaan tali kawat, diameter, keausan, serta keadaan hook
     icon: bi-link-45deg
   - name: Sistem Rem
-    description: Pengujian brake motor, holding brake, serta emergency brake
+    description: Pengujian brake motor, holding brake, dan emergency brake
     icon: bi-sign-stop
   - name: Sistem Kelistrikan
-    description: Pemeriksaan panel kontrol, motor, limit switch, serta sistem pengaman
+    description: Pemeriksaan panel kontrol, motor, ambang switch, serta sistem pengaman
     icon: bi-lightning-charge
   - name: Runway dan Rail
-    description: Inspeksi situasi rel, alignment, end stop, serta sistem buffering
+    description: Inspeksi situasi rel, alignment, end stop, dan sistem buffering
     icon: bi-train-front
 proses_inspeksi:
   name: Proses Riksa Uji Overhead Crane
@@ -278,5 +277,5 @@ faq_riksa_uji:
     answer: Sertifikat riksa uji overhead crane berlaku selama 1 (satu) tahun sejak
       tanggal penerbitan sesuai Permenaker No. 8 Tahun 2020. Setelah masa berlaku
       habis, overhead crane wajib dilakukan riksa uji ulang untuk memperbarui sertifikat.
-lastmod: '2026-11-09T10:40:45+0000'
+lastmod: '2026-11-29T11:15:51+0000'
 ---

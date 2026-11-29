@@ -2,8 +2,8 @@
 layout: page/page--service-category
 title: Riksa Uji Pesawat Tenaga dan Produksi
 description: Jasa riksa uji serta pemeriksaan K3 pesawat tenaga serta produksi profesional
-  termasuk genset, motor bakar, turbin, mesin perkakas, mesin produksi, pompa, kompresor,
-  serta tanur sesuai acuan Kementerian Ketenagakerjaan RI. Melayani seluruh Indonesia
+  mencakup genset, motor bakar, turbin, mesin perkakas, mesin produksi, pompa, kompresor,
+  serta tanur sesuai standar Kementerian Ketenagakerjaan RI. Melayani seluruh Indonesia
   dengan cara cara cara sertifikat resmi.
 permalink: "/layanan/riksa-uji-pesawat-tenaga-dan-produksi/"
 category: Riksa Uji Pesawat Tenaga Dan Produksi
@@ -23,15 +23,14 @@ intro:
   h1: Riksa Uji Pesawat Tenaga dan Produksi - Inspeksi K3 Profesional
   para_1: Apa yang dimaksud secara cara cara cara riksa uji pesawat tenaga serta produksi?
     Riksa uji pesawat tenaga serta produksi adalah pemeriksaan serta pengujian keselamatan
-    berkala terhadap semua jenis mesin penggerak mula, mesin alat, mesin produksi,
-    pompa, kompresor, serta alat industri lainnya yang diatur dalam Peraturan Menteri
-    Ketenagakerjaan. Pengecekan ini wajib dijalankan dalam rangka menjamin alat berfungsi
-    secara cara cara cara aman serta berdasarkan kriteria K3 yang berlaku terhadap
-    Indonesia.
+    berkala kepada semua jenis mesin penggerak mula, mesin alat, mesin produksi, pompa,
+    kompresor, serta alat industri lainnya yang diatur dalam Peraturan Menteri Ketenagakerjaan.
+    Pengecekan ini wajib dijalankan dalam rangka menjamin alat bekerja secara cara
+    cara cara aman serta berdasarkan kriteria K3 yang berlaku kepada Indonesia.
   para_2: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan serta Kesehatan
     Kerja) yang telah mendapat izin resmi dari Kementerian Ketenagakerjaan RI, menyediakan
-    layanan riksa uji pesawat tenaga serta produksi yang komprehensif dengan cara
-    cara cara tim inspector bersertifikat serta perkakas testing yang terkalibrasi.
+    layanan riksa uji pesawat tenaga serta produksi yang komprehensif secara cara
+    cara cara tim inspector bersertifikat serta peralatan testing yang terkalibrasi.
     Kami melayani bermacam-macam industri mencakup manufaktur, pertambangan, pembangkit
     listrik, serta pengolahan dalam rangka memverifikasi keselamatan operasional serta
     compliance pada regulasi pemerintah.
@@ -80,9 +79,9 @@ mengapa_penting:
     akan akan akan akan akan akan akan tetapi investasi keselamatan yang melindungi
     nyawa pekerja dan aset perusahaan. Kegagalan mesin produksi dapat menyebabkan
     kecelakaan fatal, kebakaran, kerusakan material, dan kerugian finansial besar.
-    Pemeriksaan berkala memverifikasi seluruh bagian kritis seperti sistem kelistrikan,
-    bagian bergerak, sistem pelumasan, dan perangkat keselamatan berfungsi optimal
-    berdasarkan spesifikasi pabrikan dan kriteria keselamatan yang berlaku.
+    Pemeriksaan berkala memverifikasi seluruh elemen kritis seperti sistem kelistrikan,
+    elemen bergerak, sistem pelumasan, dan perangkat keselamatan bekerja optimal berdasarkan
+    spesifikasi pabrikan dan kriteria keselamatan yang berlaku.
 proses_riksa_uji:
   h2: Proses Riksa Uji di PT. Cipta Mas Jaya
   para: Proses riksa uji kami dirancang efisien dan tidak mengganggu operasional perusahaan
@@ -91,7 +90,7 @@ proses_riksa_uji:
     Setiap inspeksi didokumentasikan detail dalam laporan komprehensif dan dilengkapi
     sertifikat kelayakan operasional yang berlaku secara legal. Kami melayani seluruh
     Indonesia dengan standar kualitas yang sama tingginya.
-lastmod: '2026-11-22T10:32:34+0000'
+lastmod: '2026-11-29T11:15:51+0000'
 ---
 <!-- ========================================================================== -->
 <!-- CONTENT AREA - Block-Based -->

@@ -1,9 +1,9 @@
 ---
 layout: page/page--service-subcategory
 title: Pompa dan Kompresor
-description: Jasa riksa uji serta pengecekan K3 pompa serta kompresor profesional
-  meliputi kompresor udara, pompa sentrifugal, pompa submersible, serta industrial
-  blower. Sertifikat resmi Kementerian Ketenagakerjaan RI.
+description: Jasa riksa uji dan pemeriksaan K3 pompa dan kompresor profesional meliputi
+  kompresor udara, pompa sentrifugal, pompa submersible, dan industrial blower. Sertifikat
+  resmi Kementerian Ketenagakerjaan RI.
 permalink: "/layanan/riksa-uji-pesawat-tenaga-dan-produksi/pompa-kompresor/"
 category: Riksa Uji Pesawat Tenaga Dan Produksi
 sub_category: Pompa dan Kompresor
@@ -21,15 +21,15 @@ keywords: riksa uji pompa, riksa uji kompresor, inspeksi kompresor udara, inspek
 intro:
   h1: Pompa dan Kompresor - Riksa Uji Peralatan Fluida Industri
   para_1: Pompa serta kompresor adalah peralatan yang dipakai dalam rangka memindahkan
-    serta memampatkan fluida (cairan serta gas) dalam prosedur industri. Kategori
-    ini termasuk kompresor udara serta gas, pompa sentrifugal serta submersible, serta
+    serta memampatkan fluida (cairan serta gas) dalam proses industri. Kategori ini
+    mencakup kompresor udara serta gas, pompa sentrifugal serta submersible, serta
     industrial blower yang wajib menjalani riksa uji berkala berdasarkan Peraturan
     Menteri Ketenagakerjaan Nomor 38 Tahun 2016.
   para_2: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan dan Kesehatan
     Kerja) resmi daripada Kementerian Ketenagakerjaan RI menyediakan layanan riksa
     uji pompa dan kompresor yang komprehensif. Tim inspector bersertifikat kami siap
-    melakukan pemeriksaan on-site kepada semua Indonesia secara cara cara cara alat
-    testing terkalibrasi dalam rangka memastikan keselamatan operasional alat Anda.
+    melakukan inspeksi on-site kepada semua Indonesia secara cara cara cara alat testing
+    terkalibrasi dalam rangka menjamin keselamatan operasional alat Anda.
 layanan_pompa_kompresor:
   h2: Layanan Riksa Uji Pompa dan Kompresor
   para: Kami melayani riksa uji untuk berbagai jenis pompa dan kompresor sesuai kebutuhan
@@ -55,9 +55,9 @@ layanan_pompa_kompresor:
 mengapa_penting:
   h2: Mengapa Riksa Uji Pompa dan Kompresor Penting?
   para: Pompa dan kompresor berfungsi terus-menerus dengan cara cara tekanan dan kecepatan
-    tinggi yang mempunyai risiko kegagalan mekanis. Kebocoran, getaran berlebih, atau
+    tinggi yang memiliki risiko kegagalan mekanis. Kebocoran, getaran berlebih, atau
     overheating dapat menyebabkan kerusakan peralatan dan kecelakaan kerja. Riksa
-    uji berkala memverifikasi seluruh komponen kritis seperti bearing, seal, impeller,
+    uji berkala memastikan seluruh komponen kritis seperti bearing, seal, impeller,
     dan safety valve berfungsi optimal. Pemeriksaan ini bukan hanya kewajiban legal
     sesuai Permenaker No. 38 Tahun 2016, akan akan akan tetapi investasi keselamatan
     yang melindungi nyawa pekerja dan aset perusahaan.
@@ -65,11 +65,11 @@ proses:
   h2: Proses Riksa Uji Pompa dan Kompresor
   para: Tim inspector kami datang ke lokasi Anda dengan cara cara cara cara cara cara
     cara peralatan testing seperti vibration analyzer, pressure gauge, flow meter,
-    dan thermal camera. Prosedur pengecekan meliputi pengecekan dokumen, pengecekan
+    dan thermal camera. Proses pemeriksaan meliputi pemeriksaan dokumen, pemeriksaan
     visual, pengujian fungsi operasional, dan pengukuran parameter kinerja. Masing-masing
-    pengecekan didokumentasikan dalam laporan komprehensif dan dilengkapi sertifikat
+    pemeriksaan didokumentasikan dalam laporan komprehensif dan dilengkapi sertifikat
     kelayakan operasional yang berlaku 1 tahun.
-lastmod: '2026-11-25T11:54:24+0000'
+lastmod: '2026-11-29T11:15:51+0000'
 ---
 <!-- ========================================================================== -->
 <!-- CONTENT AREA - Block-Based -->

@@ -1,10 +1,10 @@
 ---
 layout: page/page--service-category
 title: Riksa Uji Pesawat Uap Bejana Tekan dan Tangki Timbun
-description: Jasa riksa pengujian serta pemeriksaan K3 pesawat uap, bejana tekan,
-  serta tangki timbun profesional mencakup boiler, pressure vessel, heat exchanger,
-  serta storage tank berdasarkan standar Kementerian Ketenagakerjaan RI. Melayani
-  semua Indonesia secara cara cara cara cara sertifikat resmi.
+description: Jasa riksa pengujian dan inspeksi K3 pesawat uap, bejana tekan, dan tangki
+  timbun profesional mencakup boiler, pressure vessel, heat exchanger, dan storage
+  tank berdasarkan standar Kementerian Ketenagakerjaan RI. Melayani semua Indonesia
+  secara cara cara cara cara sertifikat resmi.
 permalink: "/layanan/riksa-uji-pesawat-uap-bejana-tekan/"
 category: Riksa Uji Pesawat Uap Bejana Tekan
 is_category_page: true
@@ -24,16 +24,16 @@ intro:
     tangki timbun? Riksa uji pesawat uap bejana tekan adalah pemeriksaan serta pengujian
     keselamatan berkala kepada seluruh jenis alat bertekanan seperti boiler, pressure
     vessel, heat exchanger, autoclave, serta tangki penyimpanan yang diatur dalam
-    Peraturan Menteri Ketenagakerjaan. Pemeriksaan ini wajib dilakukan dalam rangka
-    menjamin alat beroperasi secara cara cara aman serta sesuai kriteria K3 yang berlaku
-    kepada Indonesia.
-  para_2: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan serta Kesehatan
-    Kerja) yang telah mendapat izin resmi dari Kementerian Ketenagakerjaan RI, menyediakan
-    layanan riksa uji pesawat uap bejana tekan serta tangki timbun yang komprehensif
-    secara cara cara cara cara cara tim inspector bersertifikat serta peralatan testing
-    yang terkalibrasi. Kami melayani bermacam-macam industri mencakup manufaktur,
-    petrokimia, pembangkit listrik, serta pengolahan migas dalam rangka memastikan
-    keselamatan operasional serta compliance pada regulasi pemerintah.
+    Peraturan Menteri Ketenagakerjaan. Inspeksi ini wajib dilakukan dalam rangka memverifikasi
+    alat beroperasi secara cara cara aman serta sesuai kriteria K3 yang berlaku kepada
+    Indonesia.
+  para_2: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan dan Kesehatan
+    Kerja) yang telah mendapat izin resmi daripada Kementerian Ketenagakerjaan RI,
+    menyediakan layanan riksa uji pesawat uap bejana tekan dan tangki timbun yang
+    komprehensif secara cara cara cara cara cara tim inspector bersertifikat dan peralatan
+    testing yang terkalibrasi. Kami melayani bermacam-macam industri mencakup manufaktur,
+    petrokimia, pembangkit listrik, dan pengolahan migas dalam rangka memastikan keselamatan
+    operasional dan compliance pada regulasi pemerintah.
 jenis_layanan:
   h2: Jenis Layanan Riksa Uji Pesawat Uap Bejana Tekan dan Tangki Timbun
   para: 'Layanan riksa uji pesawat uap bejana tekan dan tangki timbun terbagi menjadi
@@ -64,9 +64,9 @@ mengapa_penting:
     akan akan akan akan akan tetapi investasi keselamatan yang melindungi nyawa pekerja
     dan aset perusahaan. Kegagalan perkakas bertekanan dapat menyebabkan ledakan fatal,
     kebakaran, kerusakan material, dan kerugian finansial besar. Pengecekan berkala
-    memverifikasi segenap komponen kritis seperti dinding bejana, safety valve, sistem
-    kontrol tekanan, dan welding integrity bekerja optimal berdasarkan spesifikasi
-    pabrikan dan kriteria keselamatan ASME, API, dan SNI.
+    memastikan segenap komponen kritis seperti dinding bejana, safety valve, sistem
+    kontrol tekanan, dan welding integrity bekerja optimal sesuai spesifikasi pabrikan
+    dan kriteria keselamatan ASME, API, dan SNI.
 proses_riksa_uji:
   h2: Proses Riksa Uji di PT. Cipta Mas Jaya
   para: Proses riksa uji kami dirancang efisien dan tidak mengganggu operasional perusahaan
@@ -75,7 +75,7 @@ proses_riksa_uji:
     terkalibrasi. Setiap inspeksi didokumentasikan detail dalam laporan komprehensif
     dan dilengkapi sertifikat kelayakan operasional yang berlaku secara legal. Kami
     melayani seluruh Indonesia dengan standar kualitas yang sama tingginya.
-lastmod: '2026-11-14T09:39:20+0000'
+lastmod: '2026-11-29T11:15:51+0000'
 ---
 <!-- ========================================================================== -->
 <!-- CONTENT AREA - Block-Based -->
