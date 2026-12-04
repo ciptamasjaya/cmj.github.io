@@ -1,12 +1,12 @@
 ---
 layout: node/node--service
 title: Riksa Uji Boiler
-description: Riksa uji boiler adalah pemeriksaan dan pengujian keselamatan ketel uap
-  oleh PJK3 resmi Kemenaker dalam rangka mendapatkan izin pemakaian pesawat uap daripada
-  Disnaker. Layanan pemeriksaan K3 segenap Indonesia.
-para_1: Riksa uji boiler merupakan pemeriksaan dan tes keselamatan terhadap ketel
-  uap yang wajib dijalankan dengan cara cara cara berkala berdasarkan Peraturan Menteri
-  Ketenagakerjaan Nomor 37 Tahun 2016. Inspeksi ini dimaksudkan dalam rangka memverifikasi
+description: Riksa uji boiler adalah inspeksi dan pengujian keselamatan ketel uap
+  oleh PJK3 resmi Kemenaker dalam rangka mendapatkan izin pemakaian pesawat uap dari
+  Disnaker. Layanan inspeksi K3 segenap Indonesia.
+para_1: Riksa uji boiler merupakan inspeksi dan tes keselamatan terhadap ketel uap
+  yang wajib dijalankan dengan cara cara cara berkala berdasarkan Peraturan Menteri
+  Ketenagakerjaan Nomor 37 Tahun 2016. Inspeksi ini dimaksudkan dalam rangka memastikan
   boiler beroperasi dengan cara cara cara aman dan berdasarkan kriteria keselamatan
   kerja yang berlaku.
 permalink: "/layanan/riksa-uji-pesawat-uap-bejana-tekan/pesawat-uap/riksa-uji-boiler/"
@@ -48,31 +48,31 @@ intro:
   name: Layanan Riksa Uji Boiler Profesional
   para: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan dan Kesehatan
     Kerja) yang telah mendapat izin resmi dari Kementerian Ketenagakerjaan RI, menyediakan
-    layanan riksa uji boiler yang komprehensif secara cara cara cara cara cara cara
-    cara tim inspector bersertifikat dan peralatan testing yang terkalibrasi.
+    layanan riksa uji boiler yang komprehensif dengan cara cara cara cara cara cara
+    cara cara tim inspector bersertifikat dan alat testing yang terkalibrasi.
   subsections:
   - h3: Dasar Hukum dan Standar Keselamatan
     para: Masing-masing pemeriksaan riksa uji boiler yang kami lakukan mengacu pada
-      regulasi serta standar keselamatan kerja yang berlaku di Indonesia, memastikan
+      regulasi serta standar keselamatan kerja yang berlaku di Indonesia, menjamin
       kepatuhan penuh pada peraturan pemerintah.
     subsections:
     - h4: Permenaker No. 37 Tahun 2016
       para: Peraturan Menteri Ketenagakerjaan Nomor 37 Tahun 2016 perihal Keselamatan
         dan Kesehatan Kerja Bejana Tekanan dan Tangki Timbun mewajibkan masing-masing
-        boiler menjalani riksa uji berkala dalam rangka menjamin kelayakan operasional.
+        boiler menjalani riksa uji berkala dalam rangka memverifikasi kelayakan operasional.
     - h4: ASME dan Standar Internasional
       para: Kepada samping mengacu pada peraturan nasional, kami juga menerapkan standar
-        ASME Boiler and Pressure Vessel Code dan standar internasional lainnya dalam
+        ASME Boiler and Pressure Vessel Code serta standar internasional lainnya dalam
         rangka memverifikasi kualitas inspeksi terbaik.
   - h3: Tim Inspector Bersertifikat
     para: Inspector kami memiliki sertifikasi resmi dari Kementerian Ketenagakerjaan
       RI secara cara cara kualifikasi Ahli K3 Pesawat Uap serta pengalaman bertahun-tahun
-      dalam bidang inspeksi boiler. Masing-masing inspeksi dijalankan secara cara
-      cara profesionalisme tinggi serta menghasilkan sertifikat yang diakui secara
-      cara cara cara nasional.
+      dalam bidang inspeksi boiler. Masing-masing inspeksi dilakukan secara cara cara
+      profesionalisme tinggi serta menghasilkan sertifikat yang diakui secara cara
+      cara cara nasional.
   - h3: Cakupan Layanan Nasional
     para: Kami melayani bermacam-macam jenis boiler termasuk fire tube boiler, water
-      tube boiler, steam generator, dan thermal oil heater kepada segenap Indonesia.
+      tube boiler, steam generator, serta thermal oil heater kepada segenap Indonesia.
       Secara cara cara jaringan inspector yang luas, kami siap melaksanakan inspeksi
       on-site kepada lokasi Anda.
 jenis_alat:
@@ -103,30 +103,29 @@ jenis_alat:
     customer service kami melalui telepon maupun WhatsApp untuk konsultasi lebih lanjut.
 komponen_inspeksi:
   name: Komponen yang Diperiksa
-  description: Pemeriksaan menyeluruh pada segenap elemen keselamatan boiler
+  description: Pemeriksaan menyeluruh pada seluruh komponen keselamatan boiler
   items:
   - name: Drum Uap
-    description: Pemeriksaan integritas struktur, ketebalan dinding, dan kondisi internal
+    description: Pemeriksaan integritas struktur, ketebalan dinding, dan keadaan internal
       drum
     icon: bi-circle
   - name: Pipa Pemanas
-    description: Pengecekan kondisi tube, deteksi korosi, dan pengukuran ketebalan
+    description: Pemeriksaan kondisi tube, deteksi korosi, dan pengukuran ketebalan
       dinding
     icon: bi-diagram-3
   - name: Burner dan Pembakaran
-    description: Pemeriksaan fungsi burner, efisiensi pembakaran, dan sistem bahan
-      bakar
+    description: Inspeksi fungsi burner, efisiensi pembakaran, dan sistem bahan bakar
     icon: bi-fire
   - name: Katup Pengaman
-    description: Tes safety valve dalam rangka memastikan dapat membuka terhadap tekanan
+    description: Tes safety valve dalam rangka memastikan dapat membuka kepada tekanan
       set
     icon: bi-shield-check
   - name: Sistem Kontrol
-    description: Pengecekan manometer, termometer, level gauge, dan sistem kontrol
+    description: Pengecekan manometer, termometer, level gauge, serta sistem kontrol
       otomatis
     icon: bi-sliders
   - name: Sistem Isolasi
-    description: Pengecekan keadaan isolasi termal dalam rangka efisiensi dan keselamatan
+    description: Pengecekan situasi isolasi termal dalam rangka efisiensi dan keselamatan
     icon: bi-box
 proses_inspeksi:
   name: Proses Riksa Uji Boiler
@@ -274,5 +273,5 @@ faq_riksa_uji:
     answer: Izin Pemakaian Pesawat Uap (Boiler) berlaku selama 2 tahun sejak tanggal
       penerbitan. Setelah masa berlaku habis, boiler wajib dilakukan riksa uji ulang
       untuk memperbarui izin pemakaian.
-lastmod: '2026-11-01T09:55:00+0000'
+lastmod: '2026-12-04T03:45:14+0000'
 ---

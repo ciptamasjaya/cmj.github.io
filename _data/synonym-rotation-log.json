@@ -11,15 +11,15 @@
     ]
   },
   "2024-08-26-jasa-riksa-uji-forklift.md": {
-    "date": "2026-11-14",
+    "date": "2026-12-04",
     "changes": 6,
     "words": [
-      "beroperasi→berfungsi",
-      "mencakup→meliputi",
-      "Prosedur→Proses",
-      "alat→perkakas",
-      "inspeksi→pengecekan",
-      "secara→dengan cara"
+      "meliputi→termasuk",
+      "komponen→bagian",
+      "amat→sungguh",
+      "sehingga→hingga",
+      "acuan→standar",
+      "dengan→secara"
     ]
   },
   "2024-10-16-riksa-uji-boiler-john-thompson-74910.md": {
@@ -101,49 +101,47 @@
     ]
   },
   "2025-05-20-pjk3-terdekat-08568258841.md": {
-    "date": "2026-11-16",
+    "date": "2026-12-04",
     "changes": 13,
     "words": [
+      "pada→terhadap",
+      "segenap→seluruh",
       "kepada→pada",
-      "semua→segenap",
-      "serta→dan",
+      "dengan→secara",
+      "dan→serta",
+      "prosedur→proses",
+      "daripada→dari",
       "secara→dengan cara",
-      "terhadap→kepada",
-      "tahapan→prosedur",
-      "sehingga→hingga",
-      "Terhadap→Kepada",
-      "dan→serta"
+      "inspeksi→pengecekan"
     ]
   },
   "2025-05-22-pjk3-jakarta-selatan.md": {
-    "date": "2026-11-25",
+    "date": "2026-12-04",
+    "changes": 14,
+    "words": [
+      "kepada→pada",
+      "seluruh→semua",
+      "serta→dan",
+      "segenap→seluruh",
+      "dan→serta",
+      "pemeriksaan→inspeksi",
+      "pada→terhadap",
+      "atau→maupun"
+    ]
+  },
+  "2025-05-24-pjk3-bekasi.md": {
+    "date": "2026-12-04",
     "changes": 14,
     "words": [
       "terhadap→kepada",
       "segenap→seluruh",
+      "dan→serta",
       "kriteria→acuan",
-      "pengecekan→pemeriksaan",
+      "kepada→pada",
       "serta→dan",
-      "proses→tahapan",
-      "hingga→sampai",
-      "perkakas→peralatan",
-      "dan→serta",
-      "maupun→atau",
-      "Dengan→Secara"
-    ]
-  },
-  "2025-05-24-pjk3-bekasi.md": {
-    "date": "2026-11-20",
-    "changes": 14,
-    "words": [
-      "pada→terhadap",
-      "semua→segenap",
+      "tahapan→prosedur",
       "pengecekan→pemeriksaan",
-      "dengan→secara",
-      "terhadap→kepada",
-      "dan→serta",
-      "proses→tahapan",
-      "inspeksi→pengecekan"
+      "mencakup→meliputi"
     ]
   },
   "2025-05-24-pjk3-semarang.md": {
@@ -333,21 +331,25 @@
     ]
   },
   "riksa-uji-boiler.md": {
-    "date": "2026-11-01",
+    "date": "2026-12-04",
     "changes": 19,
     "words": [
-      "semua→segenap",
-      "pengecekan→pemeriksaan",
-      "serta→dan",
-      "Pemeriksaan→Inspeksi",
-      "dengan→secara",
-      "Pengecekan→Pemeriksaan",
-      "kepada→pada",
-      "situasi→kondisi",
-      "pada→terhadap",
+      "pemeriksaan→inspeksi",
+      "daripada→dari",
+      "memverifikasi→memastikan",
+      "peralatan→alat",
+      "secara→dengan cara",
+      "segenap→seluruh",
+      "elemen→komponen",
       "kondisi→keadaan",
-      "tentang→perihal",
-      "daripada→dari"
+      "Pengecekan→Pemeriksaan",
+      "Pemeriksaan→Inspeksi",
+      "terhadap→kepada",
+      "dan→serta",
+      "keadaan→situasi",
+      "memastikan→menjamin",
+      "menjamin→memverifikasi",
+      "dijalankan→dilakukan"
     ]
   },
   "2024-09-12-mengapa-forklift-hyster-h50ft-ideal-untuk-aplikasi-luar-ruangan.md": {
@@ -668,25 +670,24 @@
     ]
   },
   "riksa-uji-scissor-lift.md": {
-    "date": "2026-11-22",
+    "date": "2026-12-04",
     "changes": 19,
     "words": [
-      "pengecekan→pemeriksaan",
-      "segenap→seluruh",
-      "pemeriksaan→inspeksi",
-      "perihal→mengenai",
-      "kriteria→acuan",
-      "dengan→secara",
-      "komponen→bagian",
-      "Pemeriksaan→Inspeksi",
-      "Pengecekan→Pemeriksaan",
-      "dan→serta",
       "serta→dan",
-      "limit→ambang",
-      "sesuai→berdasarkan",
-      "standar→kriteria",
-      "Tiap→Masing-masing",
-      "maupun→atau"
+      "dari→daripada",
+      "atau→maupun",
+      "berdasarkan→sesuai",
+      "pada→terhadap",
+      "acuan→standar",
+      "semua→segenap",
+      "dan→serta",
+      "Inspeksi→Pengecekan",
+      "Pemeriksaan→Inspeksi",
+      "ambang→batas",
+      "segenap→seluruh",
+      "kriteria→acuan",
+      "memiliki→mempunyai",
+      "seluruh→semua"
     ]
   }
 }

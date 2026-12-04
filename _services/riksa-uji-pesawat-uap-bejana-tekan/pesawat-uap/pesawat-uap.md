@@ -64,7 +64,7 @@ proses:
     serta functional test safety device. Masing-masing pengecekan didokumentasikan
     dalam laporan komprehensif serta dilengkapi sertifikat kelayakan operasional yang
     berlaku 1 tahun.
-_content_refreshed_at: '2026-11-29T11:15:52+0000'
+_content_refreshed_at: '2026-12-04T03:45:14+0000'
 lastmod: '2026-11-25T11:54:24+0000'
 ---
 <!-- ========================================================================== -->
