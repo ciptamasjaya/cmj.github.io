@@ -3,7 +3,7 @@ layout: node/node--riksa-uji
 title: Riksa Uji Overhead Crane
 rating_id: riksa-uji-overhead-crane
 description: Riksa pengujian overhead crane adalah pengecekan serta pengujian keselamatan
-  crane jembatan dalam rangka memastikan operasional aman sesuai acuan K3 serta Permenaker.
+  crane jembatan dalam rangka menjamin operasional aman sesuai standar K3 serta Permenaker.
 keywords: riksa uji overhead crane, jasa riksa uji crane, inspeksi crane, crane jembatan,
   pesawat angkat, PJK3, sertifikasi K3, uji beban crane
 content_intro:
@@ -68,14 +68,15 @@ images:
     tahapan penting dalam riksa uji K3 pesawat angkat untuk memastikan kapasitas angkat
     aman
 related_service: "/layanan/riksa-uji-pesawat-angkat-angkut/pesawat-angkat/riksa-uji-overhead-crane/"
-lastmod: '2026-11-18T10:54:48+0000'
+lastmod: '2026-12-09T15:45:56+0000'
 section_hero:
   title: Butuh Layanan Riksa Uji Overhead Crane
   theme: orange
   area: Seluruh Indonesia
   description: PT. Cipta Mas Jaya adalah PJK3 resmi berlisensi Kemenaker yang melayani
-    pemeriksaan dan uji overhead crane secara cara cara cara cara cara cara cara profesional.
-    Dapatkan sertifikat kelayakan operasi dalam rangka crane jembatan Anda.
+    pemeriksaan serta uji overhead crane dengan cara cara cara cara cara cara cara
+    cara profesional. Dapatkan sertifikat kelayakan operasi dalam rangka crane jembatan
+    Anda.
   label_wilayah: 'Melayani Wilayah:'
   wilayah_layanan:
   - Jabodetabek
@@ -716,8 +717,8 @@ section_conclusion:
     merupakan langkah krusial dalam rangka memverifikasi keselamatan dan efisiensi
     operasional dalam penggunaan peralatan angkat ini. Tahapan riksa uji yang sistematis
     dan rutin, mulai daripada persiapan sampai dokumentasi hasil, sangat krusial dalam
-    rangka mengidentifikasi potensi masalah sebelum menyebabkan kecelakaan. Secara
-    cara melaksanakan riksa uji dengan cara cara cara berkala, perusahaan dapat:"
+    rangka mengidentifikasi potensi masalah sebelum menyebabkan kecelakaan. Dengan
+    cara cara menjalankan riksa uji dengan cara cara cara berkala, perusahaan dapat:"
   highlights:
   - key: Mencegah Kecelakaan Kerja
     value: Menjaga keselamatan operator crane dan pekerja di area bawah crane dari
