@@ -1,7 +1,7 @@
 ---
 layout: page/page--service-subcategory
 title: Tanur
-description: Jasa riksa uji serta inspeksi K3 tanur profesional mencakup furnace,
+description: Jasa riksa uji serta pengecekan K3 tanur profesional meliputi furnace,
   oven industri, industrial chiller, serta cooling tower. Sertifikat resmi Kementerian
   Ketenagakerjaan RI.
 permalink: "/layanan/riksa-uji-pesawat-tenaga-dan-produksi/tanur/"
@@ -20,15 +20,15 @@ keywords: riksa uji tanur, inspeksi furnace, inspeksi oven industri, inspeksi ch
   inspeksi cooling tower, PJK3, sertifikasi K3
 intro:
   h1: Tanur - Riksa Uji Peralatan Termal Industri
-  para_1: Tanur adalah perkakas yang dipakai dalam rangka tahapan pemanasan atau pendinginan
-    dalam industri manufaktur dan pengolahan. Kategori ini mencakup furnace, oven
-    industri, industrial chiller, dan cooling tower yang wajib menjalani riksa uji
-    berkala sesuai Peraturan Menteri Ketenagakerjaan Nomor 38 Tahun 2016.
+  para_1: Tanur adalah perkakas yang dimanfaatkan dalam rangka tahapan pemanasan maupun
+    pendinginan dalam industri manufaktur dan pengolahan. Kategori ini mencakup furnace,
+    oven industri, industrial chiller, dan cooling tower yang wajib menjalani riksa
+    uji berkala sesuai Peraturan Menteri Ketenagakerjaan Nomor 38 Tahun 2016.
   para_2: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan dan Kesehatan
     Kerja) resmi dari Kementerian Ketenagakerjaan RI menyediakan layanan riksa pengujian
-    tanur yang komprehensif. Tim inspector bersertifikat kami siap melakukan pengecekan
-    on-site kepada semua Indonesia secara cara cara peralatan testing terkalibrasi
-    dalam rangka menjamin keselamatan operasional peralatan Anda.
+    tanur yang komprehensif. Tim inspector bersertifikat kami siap melaksanakan pengecekan
+    on-site kepada semua Indonesia secara cara cara alat testing terkalibrasi dalam
+    rangka menjamin keselamatan operasional alat Anda.
 layanan_tanur:
   h2: Layanan Riksa Uji Tanur
   para: Kami melayani riksa uji untuk berbagai jenis peralatan termal sesuai kebutuhan
@@ -47,23 +47,23 @@ layanan_tanur:
     icon: bi-snow
 mengapa_penting:
   h2: Mengapa Riksa Uji Tanur Penting?
-  para: Tanur serta perkakas termal bekerja terhadap suhu ekstrem (amat panas atau
+  para: Tanur serta perkakas termal bekerja terhadap suhu ekstrem (amat panas maupun
     amat dingin) yang mempunyai risiko kebakaran, ledakan, serta cedera akibat paparan
-    suhu. Kegagalan sistem kontrol atau kebocoran refrigerant dapat menyebabkan kecelakaan
-    fatal. Riksa uji berkala memastikan semua bagian kritis seperti burner, sistem
-    kontrol temperatur, safety valve, serta sensor bekerja optimal. Pengecekan ini
-    bukan hanya kewajiban legal sesuai Permenaker No. 38 Tahun 2016, akan akan akan
-    akan akan akan akan akan akan tetapi investasi keselamatan yang melindungi nyawa
-    pekerja serta aset perusahaan.
+    suhu. Kegagalan sistem kontrol maupun kebocoran refrigerant dapat menyebabkan
+    kecelakaan fatal. Riksa uji berkala menjamin semua bagian kritis seperti burner,
+    sistem kontrol temperatur, safety valve, serta sensor bekerja optimal. Pengecekan
+    ini bukan hanya kewajiban legal sesuai Permenaker No. 38 Tahun 2016, akan akan
+    akan akan akan akan akan akan akan tetapi investasi keselamatan yang melindungi
+    nyawa pekerja serta aset perusahaan.
 proses:
   h2: Proses Riksa Uji Tanur
   para: Tim inspector kami datang ke lokasi Anda secara cara cara cara peralatan testing
     seperti thermal imaging camera, thermocouple, combustion analyzer, dan refrigerant
-    leak detector. Tahapan inspeksi meliputi inspeksi dokumen, inspeksi visual, pengujian
+    leak detector. Prosedur inspeksi termasuk inspeksi dokumen, inspeksi visual, pengujian
     fungsi operasional, dan pengukuran parameter temperatur. Masing-masing inspeksi
     didokumentasikan dalam laporan komprehensif dan dilengkapi sertifikat kelayakan
     operasional yang berlaku 1 tahun.
-lastmod: '2026-11-22T10:32:34+0000'
+lastmod: '2026-12-10T17:30:18+0000'
 ---
 <!-- ========================================================================== -->
 <!-- CONTENT AREA - Block-Based -->
