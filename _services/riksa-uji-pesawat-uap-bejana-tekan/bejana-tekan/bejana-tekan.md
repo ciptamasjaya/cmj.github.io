@@ -101,7 +101,7 @@ proses:
     kepada sambungan las, serta hydrostatic test. Masing-masing inspeksi didokumentasikan
     dalam laporan komprehensif serta dilengkapi sertifikat kelayakan operasional yang
     berlaku 1 tahun.
-_content_refreshed_at: '2026-12-10T17:30:18+0000'
+_content_refreshed_at: '2026-12-12T17:33:02+0000'
 lastmod: '2026-12-09T15:45:56+0000'
 ---
 <!-- ========================================================================== -->

@@ -1,11 +1,11 @@
 ---
 layout: node/node--service
 title: Riksa Uji Tower Crane
-description: Riksa uji tower crane adalah inspeksi serta pengujian keselamatan crane
-  menara oleh PJK3 resmi Kemenaker dalam rangka mendapatkan SIA/SILO/Suket K3 dari
-  Disnaker. Layanan inspeksi K3 semua Indonesia.
+description: Riksa uji tower crane adalah pengecekan serta pengujian keselamatan crane
+  menara oleh PJK3 resmi Kemenaker dalam rangka mendapatkan SIA/SILO/Suket K3 daripada
+  Disnaker. Layanan pengecekan K3 semua Indonesia.
 para_1: Riksa uji tower crane adalah inspeksi dan pengujian pada pesawat angkat jenis
-  menara berdasarkan secara cara cara Permenaker No. 8 Tahun 2020 mengenai Keselamatan
+  menara sesuai dengan cara cara cara Permenaker No. 8 Tahun 2020 mengenai Keselamatan
   dan Kesehatan Kerja Pesawat Angkat dan Pesawat Angkut.
 permalink: "/layanan/riksa-uji-pesawat-angkat-angkut/pesawat-angkat/riksa-uji-tower-crane/"
 category: Riksa Uji Pesawat Angkat Angkut
@@ -41,34 +41,34 @@ keywords: riksa uji tower crane, jasa riksa uji tower crane, inspeksi tower cran
 rating_id: riksa-uji-tower-crane
 custom_schema:
 - schema/schema--service-reviews.html
-lastmod: '2026-12-07T12:25:36+0000'
+lastmod: '2026-12-12T17:33:02+0000'
 intro:
   name: Layanan Riksa Uji Tower Crane Profesional
   para: PT. Cipta Mas Jaya menyediakan layanan riksa uji tower crane dengan cara cara
-    cara cara cara inspector bersertifikat serta berpengalaman. Kami memastikan tower
-    crane Anda mencukupi kriteria keselamatan yang ditetapkan oleh Kementerian Ketenagakerjaan
+    cara cara cara inspector bersertifikat dan berpengalaman. Kami memastikan tower
+    crane Anda mencukupi acuan keselamatan yang ditetapkan oleh Kementerian Ketenagakerjaan
     RI.
   subsections:
   - h3: Dasar Hukum dan Standar Keselamatan
-    para: Riksa uji tower crane wajib dilakukan sesuai regulasi keselamatan kerja
+    para: Riksa uji tower crane wajib dilakukan berdasarkan regulasi keselamatan kerja
       yang berlaku terhadap Indonesia dalam rangka memastikan keamanan operasional
       terhadap proyek konstruksi.
     subsections:
     - h4: Permenaker No. 8 Tahun 2020
       para: Peraturan Menteri Ketenagakerjaan tentang Keselamatan dan Kesehatan Kerja
         Pesawat Angkat dan Pesawat Angkut mewajibkan pengujian berkala dalam rangka
-        segenap jenis crane meliputi tower crane.
+        seluruh jenis crane meliputi tower crane.
     - h4: Standar FEM dan ISO
       para: Pengujian dijalankan mengacu terhadap kriteria internasional FEM (Federation
         Europeenne de la Manutention) dan ISO 12480 dalam rangka crane safety dan
-        Kriteria Nasional Indonesia (SNI) yang berlaku.
+        Acuan Nasional Indonesia (SNI) yang berlaku.
   - h3: Tim Inspector Bersertifikat
-    para: Tim inspector kami memiliki sertifikat kompetensi dari BNSP dan telah berpengalaman
+    para: Tim inspector kami mempunyai sertifikat kompetensi dari BNSP dan telah berpengalaman
       lebih dari 10 tahun dalam bidang pemeriksaan pesawat angkat mencakup bermacam-macam
       jenis tower crane dalam rangka proyek konstruksi gedung dan infrastruktur.
   - h3: Cakupan Layanan Nasional
     para: Kami melayani riksa uji tower crane terhadap semua Indonesia, daripada proyek
-      konstruksi gedung bertingkat, jembatan, sehingga infrastruktur besar. Tim kami
+      konstruksi gedung bertingkat, jembatan, hingga infrastruktur besar. Tim kami
       siap datang ke lokasi proyek Anda kapanpun dibutuhkan.
 jenis_alat:
   name: Jenis Tower Crane yang Kami Layani
@@ -102,31 +102,31 @@ jenis_alat:
     kami untuk konsultasi lebih lanjut.
 komponen_inspeksi:
   name: Komponen Tower Crane yang Diperiksa
-  description: Inspeksi menyeluruh pada seluruh komponen keselamatan tower crane
+  description: Inspeksi menyeluruh terhadap semua komponen keselamatan tower crane
   items:
   - name: Mast dan Tower Section
     description: Pengecekan struktur menara, sambungan antar section, baut pengikat,
-      serta kondisi las pada korosi maupun deformasi.
+      serta kondisi las pada korosi atau deformasi.
     icon: bi-building
   - name: Slewing Unit
-    description: Pemeriksaan mekanisme putar termasuk slewing ring, motor slewing,
-      dan sistem pengereman rotasi.
+    description: Inspeksi mekanisme putar termasuk slewing ring, motor slewing, dan
+      sistem pengereman rotasi.
     icon: bi-arrow-repeat
   - name: Jib dan Counter-Jib
-    description: Pemeriksaan kondisi lengan horizontal, sambungan, trolley rail, dan
+    description: Pemeriksaan kondisi lengan horizontal, sambungan, trolley rail, serta
       counterweight dalam rangka keseimbangan crane.
     icon: bi-arrows-expand
   - name: Hoisting Mechanism
     description: Pemeriksaan winch, drum, wire rope, hook block, serta sistem brake
-      hoist dalam rangka menjamin fungsi pengangkatan aman.
+      hoist dalam rangka memverifikasi fungsi pengangkatan aman.
     icon: bi-arrow-up-circle
   - name: Cabin dan Sistem Kontrol
-    description: Inspeksi keadaan cabin operator, panel kontrol, joystick, display,
+    description: Pengecekan keadaan cabin operator, panel kontrol, joystick, display,
       dan sistem komunikasi.
     icon: bi-display
   - name: Safety Devices
     description: Tes load moment limiter, anemometer, anti-collision, travel limit
-      switch, dan emergency stop.
+      switch, serta emergency stop.
     icon: bi-shield-check
 proses_inspeksi:
   name: Proses Riksa Uji Tower Crane

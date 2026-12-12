@@ -130,18 +130,17 @@
     ]
   },
   "2025-05-24-pjk3-bekasi.md": {
-    "date": "2026-12-04",
+    "date": "2026-12-12",
     "changes": 14,
     "words": [
-      "terhadap→kepada",
-      "segenap→seluruh",
-      "dan→serta",
-      "kriteria→acuan",
       "kepada→pada",
+      "seluruh→semua",
       "serta→dan",
-      "tahapan→prosedur",
+      "pada→terhadap",
+      "dan→serta",
       "pengecekan→pemeriksaan",
-      "mencakup→meliputi"
+      "perkakas→peralatan",
+      "pemeriksaan→inspeksi"
     ]
   },
   "2025-05-24-pjk3-semarang.md": {
@@ -484,25 +483,27 @@
     ]
   },
   "riksa-uji-tower-crane.md": {
-    "date": "2026-12-07",
+    "date": "2026-12-12",
     "changes": 19,
     "words": [
-      "pemeriksaan→inspeksi",
-      "daripada→dari",
-      "sesuai→berdasarkan",
-      "memenuhi→mencukupi",
-      "standar→kriteria",
-      "segenap→seluruh",
-      "elemen→komponen",
-      "atau→maupun",
-      "meliputi→termasuk",
-      "situasi→kondisi",
-      "dan→serta",
-      "kondisi→keadaan",
+      "inspeksi→pengecekan",
+      "dari→daripada",
+      "secara→dengan cara",
+      "berdasarkan→sesuai",
       "serta→dan",
-      "dijalankan→dilakukan",
-      "dilaksanakan→dijalankan",
-      "pada→terhadap"
+      "kriteria→acuan",
+      "seluruh→semua",
+      "pada→terhadap",
+      "maupun→atau",
+      "Pemeriksaan→Inspeksi",
+      "dan→serta",
+      "menjamin→memverifikasi",
+      "Inspeksi→Pengecekan",
+      "sesuai→berdasarkan",
+      "segenap→seluruh",
+      "Kriteria→Acuan",
+      "memiliki→mempunyai",
+      "sehingga→hingga"
     ]
   },
   "riksa-uji-pesawat-tenaga-dan-produksi.md": {
@@ -563,18 +564,18 @@
     ]
   },
   "pompa-kompresor.md": {
-    "date": "2026-11-29",
+    "date": "2026-12-12",
     "changes": 10,
     "words": [
-      "serta→dan",
-      "pengecekan→pemeriksaan",
-      "prosedur→proses",
-      "termasuk→mencakup",
-      "memastikan→menjamin",
+      "dan→serta",
       "pemeriksaan→inspeksi",
-      "mempunyai→memiliki",
-      "memverifikasi→memastikan",
-      "Prosedur→Proses"
+      "berdasarkan→sesuai",
+      "proses→tahapan",
+      "kepada→pada",
+      "melakukan→melaksanakan",
+      "komponen→bagian",
+      "Pemeriksaan→Inspeksi",
+      "Proses→Tahapan"
     ]
   },
   "sistem-transmisi.md": {
