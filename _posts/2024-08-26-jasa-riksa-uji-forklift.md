@@ -3,7 +3,7 @@ layout: node/node--riksa-uji
 title: Riksa Uji Forklift
 rating_id: riksa-uji-forklift
 description: Riksa uji forklift adalah prosedur pengecekan serta pengujian kepada
-  kondisi teknis serta operasional forklift termasuk pengecekan bagian mekanis, sistem
+  kondisi teknis serta operasional forklift mencakup pengecekan elemen mekanis, sistem
   hidraulik, rem, ban, serta sistem pengangkutan beban, Tujuannya adalah dalam rangka
   mengidentifikasi potensi kerusakan atau masalah yang dapat menyebabkan kecelakaan
   kerja, menjamin bahwa peralatan tersebut berfungsi secara cara baik serta aman digunakan
@@ -100,7 +100,7 @@ section_hero:
   theme: orange
   area: Seluruh Indonesia
   description: PT. Cipta Mas Jaya adalah PJK3 resmi berlisensi Kemenaker yang melayani
-    pengecekan serta tes forklift secara cara cara cara cara cara cara cara standar
+    pemeriksaan dan tes forklift secara cara cara cara cara cara cara cara standar
     profesional. Dapatkan sertifikat kelayakan operasi dalam rangka forklift Anda.
   label_wilayah: 'Melayani Wilayah:'
   wilayah_layanan:
@@ -832,9 +832,9 @@ section_conclusion:
   title: Kesimpulan
   icon: bi-check2-square
   intro: "<a href='https://maps.app.goo.gl/KwFSALZKY9WMrK5C6'>Riksa pengujian forklift</a>
-    merupakan langkah vital dalam rangka menjamin keselamatan serta efisiensi operasional
+    merupakan langkah penting dalam rangka menjamin keselamatan serta efisiensi operasional
     dalam penggunaan perkakas berat ini. Proses riksa pengujian yang sistematis serta
-    rutin, mulai daripada persiapan hingga dokumentasi temuan, sungguh vital dalam
+    rutin, mulai daripada persiapan hingga dokumentasi temuan, sangat penting dalam
     rangka mengidentifikasi potensi masalah sebelum menjadi kecelakaan. Dengan cara
     cara cara cara melaksanakan riksa pengujian secara cara berkala, perusahaan dapat:"
   highlights:
@@ -855,5 +855,5 @@ section_conclusion:
     label: Hubungi Kami
     icon: bi-telephone
 related_service: "/layanan/riksa-uji-pesawat-angkat-angkut/pesawat-angkut/riksa-uji-forklift/"
-lastmod: '2026-12-04T03:45:14+0000'
+lastmod: '2026-12-13T16:52:58+0000'
 ---

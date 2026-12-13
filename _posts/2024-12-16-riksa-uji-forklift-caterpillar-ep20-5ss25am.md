@@ -2,8 +2,8 @@
 layout: node/node--inspection-report
 title: Riksa Uji Forklift Caterpillar EP20 / 5SS25AM
 date: 2024-12-16 22:06:35.000000000 +07:00
-description: Laporan outcome riksa uji forklift elektrik Caterpillar EP20 / 5SS25AM
-  nomor seri E2B00501 mencakup inspeksi visual, pengujian operasional, teknis, NDT,
+description: Laporan hasil riksa uji forklift elektrik Caterpillar EP20 / 5SS25AM
+  nomor seri E2B00501 meliputi inspeksi visual, pengujian operasional, teknis, NDT,
   serta uji beban.
 header_bg: "#e67e22"
 report_number: CMJ/RU/2024/1216-001
@@ -59,30 +59,30 @@ video:
   duration: ''
 paragraphs:
 - <strong><a href="/2024/08/26/jasa-riksa-uji-forklift/">Riksa Uji Forklift</a></strong>
-  adalah proses inspeksi serta pengujian menyeluruh pada situasi serta kinerja forklift
+  adalah proses inspeksi serta pengujian menyeluruh pada kondisi serta kinerja forklift
   dalam rangka memverifikasi bahwa alat tersebut berfungsi secara cara aman serta
-  sesuai secara cara standar keselamatan kerja. Inspeksi ini termasuk evaluasi komponen
+  sesuai secara cara kriteria keselamatan kerja. Inspeksi ini termasuk evaluasi komponen
   mekanik seperti sistem hidrolik, rem, serta roda; struktur rangka; serta sistem
   kelistrikan serta penggerak. Pada samping itu, dilaksanakan pula uji beban dalam
   rangka memverifikasi forklift mampu mengangkat serta memindahkan beban sesuai kapasitas
   yang ditentukan tanpa risiko kegagalan. Riksa uji ini ditujukan dalam rangka mencegah
   kecelakaan kerja, mendeteksi potensi kerusakan sejak dini, serta memverifikasi kepatuhan
   pada peraturan keselamatan yang berlaku terhadap tempat kerja.
-- Riksa uji forklift merupakan komponen dari <strong><a href="/2024/08/21/riksa-uji-k3-pesawat-angkat-dan-angkut/">riksa
-  uji pesawat angkat dan angkut</a></strong>, sebagaimana diatur dalam regulasi keselamatan
-  kerja yang berlaku. Forklift dikategorikan sebagai alat angkat-angkut karena kemampuannya
-  dalam mengangkat, memindahkan, dan menempatkan beban secara cara cara cara mekanis.
-  Oleh karena itu, pemeriksaan kepada forklift mengikuti standar teknis yang sama
-  seperti pesawat angkat-angkut lainnya, mencakup aspek struktur, mekanisme penggerak,
-  dan perangkat pengaman.
+- Riksa uji forklift merupakan komponen dari <strong><a href="/2024/08/21/riksa-uji-k3-pesawat-angkat-serta-angkut/">riksa
+  uji pesawat angkat serta angkut</a></strong>, sebagaimana diatur dalam regulasi
+  keselamatan kerja yang berlaku. Forklift dikategorikan sebagai alat angkat-angkut
+  karena kemampuannya dalam mengangkat, memindahkan, serta menempatkan beban secara
+  cara cara cara mekanis. Oleh karena itu, pemeriksaan kepada forklift mengikuti standar
+  teknis yang sama seperti pesawat angkat-angkut lainnya, meliputi aspek struktur,
+  mekanisme penggerak, serta perangkat pengaman.
 - Kepada forklift elektrik seperti <strong>Caterpillar EP20 / 5SS25AM</strong> secara
   cara nomor seri <strong>E2B00501</strong>, pemeriksaan lebih fokus pada sistem kelistrikan
-  meliputi baterai, kabel accu, keadaan pengisian daya, serta sistem kontrol elektrik.
+  termasuk baterai, kabel accu, keadaan pengisian daya, dan sistem kontrol elektrik.
   Forklift elektrik tidak memiliki komponen mesin pembakaran internal seperti fuel
   pump, tangki solar, maupun turbo charger, sehingga pemeriksaan disesuaikan secara
   cara karakteristik alat.
-- Prosedur riksa uji ini dilaksanakan oleh <strong><a href="/about/pjk3/">PJK3</a></strong>
-  yang terdaftar terhadap Kementerian Ketenagakerjaan, memastikan masing-masing tahap
+- Proses riksa uji ini dilaksanakan oleh <strong><a href="/about/pjk3/">PJK3</a></strong>
+  yang terdaftar kepada Kementerian Ketenagakerjaan, memastikan masing-masing tahap
   inspeksi dilaksanakan sesuai dengan cara regulasi keselamatan kerja yang berlaku.
   Pengujian mencakup evaluasi kinerja mekanik, inspeksi sistem hidrolik serta kelistrikan,
   serta inspeksi bagian kritis seperti rem, roda, serta perangkat pengaman lainnya.
@@ -90,7 +90,7 @@ section_glossary:
   title: Istilah dan Definisi
   intro: Sebelum membahas lebih lanjut mengenai Riksa Uji Forklift Caterpillar EP20
     / 5SS25AM nomor seri E2B00501, krusial dalam rangka memahami beberapa istilah
-    yang sering dipakai dalam konteks keselamatan kerja serta prosedur pemeriksaan
+    yang sering dimanfaatkan dalam konteks keselamatan kerja dan prosedur pemeriksaan
     ini.
   terms:
   - term: PJK3
@@ -100,46 +100,46 @@ section_glossary:
       pelatihan, serta konsultasi terkait keselamatan serta kesehatan kerja (K3).
       Perusahaan ini, seperti <strong>PT. Cipta Mas Jaya</strong>, dilisensikan oleh
       pemerintah dalam rangka melakukan riksa uji pada alat teknis, meliputi forklift,
-      serta memverifikasi alat tersebut memenuhi standar keselamatan yang berlaku.
+      serta memastikan alat tersebut memenuhi standar keselamatan yang berlaku.
   - term: Riksa Uji
     definition: <strong><a href="/about/riksa-uji/">Riksa Uji</a></strong> adalah
-      prosedur inspeksi teknis dengan cara cara menyeluruh terhadap alat industri
+      prosedur inspeksi teknis dengan cara cara menyeluruh terhadap perkakas industri
       yang melibatkan pengujian operasional, teknis, serta visual dalam rangka menjamin
-      alat tersebut dalam situasi baik serta aman dalam rangka dipakai. Tahapan ini
-      penting dalam rangka mencegah kegagalan fungsi serta menjaga efisiensi alat
+      perkakas tersebut dalam situasi baik serta aman dalam rangka dipakai. Tahapan
+      ini penting dalam rangka mencegah kegagalan fungsi serta menjaga efisiensi perkakas
       dalam mendukung operasional sehari-hari.
   - term: PJK3 Riksa Uji
     definition: <strong><a href="/about/pjk3-riksa-uji/">PJK3 Riksa Uji</a></strong>
-      adalah perusahaan yang tersertifikasi oleh pemerintah dalam rangka menjalankan
+      adalah perusahaan yang tersertifikasi oleh pemerintah dalam rangka melakukan
       inspeksi serta pengujian teknis kepada bermacam-macam jenis alat industri, seperti
       <strong>forklift</strong>. <strong>PT. Cipta Mas Jaya</strong> sebagai <strong>PJK3
-      Riksa Uji</strong> memiliki kewenangan dalam rangka menjalankan pengujian kepada
+      Riksa Uji</strong> memiliki kewenangan dalam rangka melakukan pengujian kepada
       alat-alat seperti <strong>Forklift Caterpillar EP20 / 5SS25AM nomor seri E2B00501</strong>.
   - term: PT. Cipta Mas Jaya sebagai PJK3 Riksa Uji
     definition: <strong>PT. Cipta Mas Jaya</strong> adalah perusahaan yang tersertifikasi
       sebagai <strong><a href="/">PJK3 Riksa Uji</a></strong>, yang mempunyai otoritas
-      dalam rangka melaksanakan pengecekan serta pengujian teknis kepada bermacam-macam
+      dalam rangka melaksanakan pengecekan serta pengujian teknis pada bermacam-macam
       alat industri, termasuk <strong>forklift</strong>. Dengan cara sertifikasi resmi
       dari pemerintah, PT. Cipta Mas Jaya bertanggung jawab menjamin bahwa masing-masing
       alat yang diuji memenuhi seluruh persyaratan keselamatan serta kesehatan kerja
       (K3).
   - term: Forklift Elektrik
     definition: "<strong>Forklift Elektrik</strong> adalah jenis forklift yang memakai
-      motor listrik dan baterai sebagai sumber tenaga penggerak, berbeda dengan cara
+      motor listrik dan baterai sebagai sumber tenaga penggerak, berbeda secara cara
       cara cara forklift konvensional yang memakai mesin pembakaran internal (diesel
       maupun bensin). Forklift elektrik lebih ramah lingkungan dan cocok dipakai terhadap
       dalam ruangan karena tidak menghasilkan emisi gas buang."
   - term: SLO (Surat Izin Layak Operasi)
     definition: "<strong>SLO</strong> adalah dokumen resmi yang dikeluarkan setelah
       forklift dinyatakan layak operasi sesuai temuan riksa uji. SLO menjadi bukti
-      bahwa forklift telah memenuhi standar keselamatan dan dapat dimanfaatkan pada
+      bahwa forklift telah memenuhi standar keselamatan serta dapat dimanfaatkan pada
       lingkungan kerja industri."
   - term: NDT (Non-Destructive Testing)
-    definition: "<strong>NDT</strong> maupun Pengujian Tidak Merusak adalah metode
-      pemeriksaan dalam rangka mendeteksi cacat maupun kerusakan kepada komponen tanpa
-      merusak struktur komponen tersebut. Terhadap forklift, NDT biasanya dilakukan
-      kepada komponen fork/garpu dalam rangka mendeteksi retakan maupun cacat struktural
-      yang tidak terlihat dengan cara cara cara cara kasat mata."
+    definition: "<strong>NDT</strong> atau Pengujian Tidak Merusak adalah metode pemeriksaan
+      dalam rangka mendeteksi cacat atau kerusakan kepada komponen tanpa merusak struktur
+      komponen tersebut. Terhadap forklift, NDT biasanya dilakukan kepada komponen
+      fork/garpu dalam rangka mendeteksi retakan atau cacat struktural yang tidak
+      terlihat dengan cara cara cara cara kasat mata."
 data_umum:
   perusahaan:
     nama: PT. Klien Industri
@@ -198,9 +198,9 @@ section_intro:
 section_visual:
   title: Pemeriksaan Visual Forklift Caterpillar EP20 Seri E2B00501
   intro: Pengecekan visual dilakukan terhadap bermacam-macam komponen forklift dalam
-    rangka mendeteksi kerusakan atau keausan yang terlihat secara cara cara cara cara
-    langsung. Terhadap forklift elektrik, inspeksi lebih fokus terhadap sistem kelistrikan,
-    baterai, serta komponen hidrolik.
+    rangka mendeteksi kerusakan maupun keausan yang terlihat dengan cara cara cara
+    cara cara langsung. Terhadap forklift elektrik, inspeksi lebih fokus terhadap
+    sistem kelistrikan, baterai, serta komponen hidrolik.
   items:
   - component: Struktur Bagian Bawah (Ban, Roda, Chasis)
     result: Kondisi ban depan dan belakang baik, kekencangan mur/baut roda normal,
@@ -233,13 +233,13 @@ section_visual:
     condition: baik
     notes: Kaca spion kiri dan kanan tersedia
   summary: Dengan cara cara cara umum kondisi visual forklift elektrik Caterpillar
-    EP20 / 5SS25AM dalam kondisi bagus. Segenap elemen utama bekerja normal tanpa
-    dijumpai kerusakan maupun keausan yang signifikan.
+    EP20 / 5SS25AM dalam kondisi baik. Segenap elemen pokok bekerja normal tanpa dijumpai
+    kerusakan maupun keausan yang signifikan.
 section_operational:
   title: Pengujian Operasional Forklift Caterpillar EP20 Seri E2B00501
   intro: Pengujian operasional dilaksanakan dalam rangka memastikan bahwa forklift
-    bekerja berdasarkan dengan cara cara cara cara spesifikasi teknis dan mampu bekerja
-    dengan cara cara cara cara aman terhadap bermacam-macam keadaan beban.
+    beroperasi berdasarkan dengan cara cara cara cara spesifikasi teknis serta mampu
+    beroperasi dengan cara cara cara cara aman terhadap bermacam-macam keadaan beban.
   procedure:
   - Mengoperasikan forklift pada kondisi tanpa beban untuk evaluasi fungsi dasar
   - Melakukan pengujian pada beban 50%, 75%, dan 100% dari kapasitas angkat
@@ -276,13 +276,13 @@ section_operational:
     standard: Normal
     status: lulus
     notes: Pengangkatan dan penurunan beban lancar
-  summary: Forklift mampu berfungsi dengan cara cara cara cara cara baik pada bermacam-macam
-    tingkat beban (50%, 75%, 100%). Semua sistem kontrol serta pengaman berfungsi
+  summary: Forklift mampu bekerja dengan cara cara cara cara cara baik pada bermacam-macam
+    tingkat beban (50%, 75%, 100%). Segenap sistem kontrol serta pengaman bekerja
     dengan cara cara cara cara cara baik tanpa kendala.
 section_technical:
   title: Pengujian Teknis Forklift Caterpillar EP20 Seri E2B00501
-  intro: Tes teknis dijalankan dalam rangka mengevaluasi kondisi struktural serta
-    mekanis dari forklift, mencakup sistem hidrolik, kelistrikan, serta komponen pengangkat.
+  intro: Tes teknis dilakukan dalam rangka mengevaluasi kondisi struktural dan mekanis
+    dari forklift, mencakup sistem hidrolik, kelistrikan, dan komponen pengangkat.
   procedure:
   - Pemeriksaan kondisi sistem hidrolik angkat dan ungkit
   - Evaluasi sistem kelistrikan dan kontrol motor
@@ -319,12 +319,13 @@ section_technical:
     standard: Normal
     status: lulus
     notes: Tidak ada kebocoran atau suara abnormal
-  summary: Semua elemen teknis mencukupi standar yang dibutuhkan. Sistem hidrolik
-    dan kelistrikan bekerja secara cara cara baik. Tidak terdapat masalah teknis signifikan.
+  summary: Segenap elemen teknis mencukupi standar yang dibutuhkan. Sistem hidrolik
+    dan kelistrikan beroperasi secara cara cara baik. Tidak terdapat masalah teknis
+    signifikan.
 section_ndt:
   title: Pengujian Non-Destruktif (NDT) Forklift Caterpillar EP20 Seri E2B00501
-  intro: Uji non-destruktif dilaksanakan dalam rangka memeriksa situasi bagian kritis
-    forklift, utamanya pada bagian fork (garpu) yang langsung terlibat dalam prosedur
+  intro: Uji non-destruktif dijalankan dalam rangka memeriksa situasi bagian kritis
+    forklift, utamanya pada bagian fork (garpu) yang langsung terlibat dalam proses
     pengangkatan beban.
   method: Pemeriksaan menggunakan metode visual inspection dan dye penetrant test
     pada fork kanan dan kiri untuk mendeteksi retakan, deformasi, atau cacat struktural
@@ -365,20 +366,20 @@ section_ndt:
     result: Tidak ada keausan
     standard: Kondisi baik
     status: lulus
-  summary: Seluruh hasil inspeksi NDT menunjukkan tidak ada cacat maupun kerusakan
-    pada komponen kritis. Fork kanan serta kiri dalam keadaan baik serta siap dipakai
+  summary: Seluruh temuan inspeksi NDT menunjukkan tidak ada cacat maupun kerusakan
+    pada komponen kritis. Fork kanan dan kiri dalam keadaan baik dan siap dipakai
     dalam rangka mengangkat beban berdasarkan kapasitas.
 section_hydrotest:
   title: Pengujian Beban Statis Forklift Caterpillar EP20 Seri E2B00501
   intro: Pengujian beban statis dilakukan dalam rangka memastikan kemampuan forklift
-    dalam menahan beban terhadap posisi diam dan memastikan tidak ada penurunan maupun
-    kebocoran terhadap sistem hidrolik.
+    dalam menahan beban terhadap posisi diam dan memastikan tidak dijumpai penurunan
+    atau kebocoran terhadap sistem hidrolik.
   working_pressure: "-"
   test_pressure: "-"
   duration: 14 Menit
-  method: Pengujian dilaksanakan dengan cara cara cara cara cara cara cara mengangkat
-    beban uji 574 kg pada ketinggian maksimal, kemudian menahan posisi selama 10 menit
-    sambil memantau stabilitas tinggi angkat serta kondisi sistem hidrolik.
+  method: Pengujian dijalankan dengan cara cara cara cara cara cara cara mengangkat
+    beban uji 574 kg terhadap ketinggian maksimal, kemudian menahan posisi selama
+    10 menit sambil memantau stabilitas tinggi angkat serta kondisi sistem hidrolik.
   steps:
   - name: Persiapan Beban Uji
     text: Siapkan beban uji seberat 574 kg dan pastikan beban terdistribusi merata
@@ -452,9 +453,9 @@ section_hydrotest:
       uji forklift untuk memastikan kelayakan dan keamanan operasional alat.
 section_safety_valve:
   title: Pengujian Beban Dinamis Forklift Caterpillar EP20 Seri E2B00501
-  intro: Pengujian beban dinamis dijalankan dalam rangka memastikan forklift mampu
-    beroperasi dengan cara cara cara aman saat mengangkat dan memindahkan beban terhadap
-    bermacam-macam tingkat kapasitas.
+  intro: Pengujian beban dinamis dijalankan dalam rangka menjamin forklift mampu beroperasi
+    dengan cara cara cara aman saat mengangkat dan memindahkan beban kepada bermacam-macam
+    tingkat kapasitas.
   total_units: 3
   steps:
   - name: Persiapan Beban 50%
@@ -527,8 +528,8 @@ section_analysis:
   title: Analisis Data dan Pembahasan Laporan Riksa Uji Forklift Caterpillar EP20
     Seri E2B00501
   intro: Setelah melakukan bermacam-macam tes terhadap <strong>Electric Forklift Caterpillar
-    EP20 / 5SS25AM nomor seri E2B00501</strong>, tahap analisis dijalankan dalam rangka
-    mengevaluasi data yang terkumpul. Analisis ini dimaksudkan dalam rangka memberikan
+    EP20 / 5SS25AM nomor seri E2B00501</strong>, tahap analisis dilakukan dalam rangka
+    mengevaluasi data yang terkumpul. Analisis ini ditujukan dalam rangka memberikan
     wawasan lebih dalam tentang keadaan forklift, performa operasional, dan identifikasi
     potensi masalah maupun area yang membutuhkan pemeliharaan lebih lanjut.
   analyses:
@@ -639,5 +640,5 @@ section_conclusion:
     di bidangnya, perusahaan ini dikenal memiliki tenaga ahli yang kompeten dan bersertifikasi.
   - Untuk informasi lebih lanjut mengenai layanan riksa uji forklift dan peralatan
     industri lainnya, silakan <a href="/contact/">hubungi kami</a>.
-lastmod: '2026-11-23T11:32:46+0000'
+lastmod: '2026-12-13T16:52:58+0000'
 ---
