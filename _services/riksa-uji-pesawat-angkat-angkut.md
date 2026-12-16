@@ -2,8 +2,8 @@
 layout: page/page--service-category
 title: Riksa Uji Pesawat Angkat Angkut
 description: Jasa riksa uji dan pengecekan K3 pesawat angkat angkut profesional mencakup
-  forklift, crane, hoist, dan conveyor berdasarkan kriteria Kementerian Ketenagakerjaan
-  RI. Melayani seluruh Indonesia dengan cara cara cara cara cara cara sertifikat resmi.
+  forklift, crane, hoist, dan conveyor sesuai kriteria Kementerian Ketenagakerjaan
+  RI. Melayani semua Indonesia dengan cara cara cara cara cara cara sertifikat resmi.
 permalink: "/layanan/riksa-uji-pesawat-angkat-angkut/"
 category: Riksa Uji Pesawat Angkat Angkut
 is_category_page: true
@@ -20,18 +20,18 @@ keywords: riksa uji pesawat angkat angkut, inspeksi forklift, inspeksi crane, in
 intro:
   h1: Riksa Uji Pesawat Angkat Angkut - Inspeksi K3 Profesional
   para_1: Apa yang dimaksud secara cara cara cara cara cara riksa uji pesawat angkat
-    angkut? Riksa uji pesawat angkat angkut adalah pengecekan dan tes keselamatan
+    angkut? Riksa uji pesawat angkat angkut adalah pemeriksaan serta tes keselamatan
     berkala kepada semua jenis peralatan angkat seperti forklift, crane, hoist, conveyor,
-    dan lift barang yang diatur dalam Peraturan Menteri Ketenagakerjaan. Pemeriksaan
+    serta lift barang yang diatur dalam Peraturan Menteri Ketenagakerjaan. Pemeriksaan
     ini wajib dilaksanakan dalam rangka memverifikasi peralatan beroperasi secara
-    cara cara cara cara cara aman dan sesuai standar K3 yang berlaku kepada Indonesia.
+    cara cara cara cara cara aman serta sesuai standar K3 yang berlaku kepada Indonesia.
   para_2: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan serta Kesehatan
     Kerja) yang telah mendapat izin resmi daripada Kementerian Ketenagakerjaan RI,
-    menyediakan layanan riksa uji pesawat angkat angkut yang komprehensif dengan cara
+    menyediakan layanan riksa uji pesawat angkat angkut yang komprehensif secara cara
     cara cara tim inspector bersertifikat serta peralatan testing yang terkalibrasi.
     Kami melayani bermacam-macam industri termasuk manufaktur, logistik, konstruksi,
     serta pertambangan dalam rangka memastikan keselamatan operasional serta compliance
-    terhadap regulasi pemerintah.
+    kepada regulasi pemerintah.
 jenis_layanan:
   h2: Jenis Layanan Riksa Uji Pesawat Angkat Angkut
   para: 'Layanan riksa uji pesawat angkat angkut terbagi menjadi dua kategori utama
@@ -55,10 +55,9 @@ mengapa_penting:
   para: Riksa uji pesawat angkat angkut bukan hanya kewajiban regulasi, akan akan
     akan akan akan akan tetapi investasi keselamatan yang melindungi nyawa pekerja
     dan aset perusahaan. Kegagalan alat angkat dapat menyebabkan kecelakaan fatal,
-    kerusakan material, dan kerugian finansial besar. Inspeksi berkala memverifikasi
+    kerusakan material, dan kerugian finansial besar. Pengecekan berkala memverifikasi
     semua elemen kritis seperti sistem hidrolik, rem, struktur penahan beban, dan
-    sistem kontrol berfungsi optimal berdasarkan spesifikasi pabrikan dan kriteria
-    keselamatan.
+    sistem kontrol berfungsi optimal sesuai spesifikasi pabrikan dan kriteria keselamatan.
 proses_riksa_uji:
   h2: Proses Riksa Uji di PT. Cipta Mas Jaya
   para: Proses riksa uji kami dirancang efisien dan tidak mengganggu operasional perusahaan
@@ -66,7 +65,7 @@ proses_riksa_uji:
     lengkap dan terkalibrasi. Setiap inspeksi didokumentasikan detail dalam laporan
     komprehensif dan dilengkapi sertifikat kelayakan operasional yang berlaku secara
     legal. Kami melayani seluruh Indonesia dengan standar kualitas yang sama tingginya.
-lastmod: '2026-12-09T15:45:56+0000'
+lastmod: '2026-12-16T13:51:09+0000'
 ---
 <!-- ========================================================================== -->
 <!-- CONTENT AREA - Block-Based -->
