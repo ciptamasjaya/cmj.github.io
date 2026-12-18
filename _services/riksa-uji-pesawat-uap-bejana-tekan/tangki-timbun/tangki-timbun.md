@@ -1,9 +1,9 @@
 ---
 layout: page/page--service-subcategory
 title: Tangki Timbun
-description: Jasa riksa uji dan pemeriksaan K3 tangki timbun profesional mencakup
+description: Jasa riksa uji dan pemeriksaan K3 tangki timbun profesional meliputi
   storage tank, LPG tank, fuel tank, dan tangki penyimpanan bahan cair maupun gas
-  bertekanan. Sertifikat resmi dari Disnaker setempat.
+  bertekanan. Sertifikat resmi daripada Disnaker setempat.
 permalink: "/layanan/riksa-uji-pesawat-uap-bejana-tekan/tangki-timbun/"
 category: Riksa Uji Pesawat Uap Bejana Tekan
 sub_category: Tangki Timbun
@@ -20,15 +20,15 @@ keywords: riksa uji tangki timbun, inspeksi storage tank, inspeksi LPG tank, ins
   fuel tank, tangki penyimpanan, PJK3, sertifikasi K3
 intro:
   h1: Tangki Timbun - Riksa Uji Tangki Penyimpanan Bertekanan
-  para_1: Tangki timbun adalah peralatan yang dimanfaatkan dalam rangka menyimpan
-    bahan cair atau gas dalam jumlah besar, baik pada tekanan atmosfer atau bertekanan.
+  para_1: Tangki timbun adalah peralatan yang digunakan dalam rangka menyimpan bahan
+    cair atau gas dalam jumlah besar, bagus pada tekanan atmosfer atau bertekanan.
     Kategori ini meliputi storage tank, LPG tank, fuel tank, chemical tank, nitrogen
     tank, oxygen tank, dan tangki penyimpanan lainnya yang wajib menjalani riksa uji
     berkala sesuai Peraturan Menteri Ketenagakerjaan Nomor 37 Tahun 2016.
-  para_2: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan dan Kesehatan
+  para_2: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan serta Kesehatan
     Kerja) resmi daripada Kementerian Ketenagakerjaan RI menyediakan layanan riksa
     uji tangki timbun yang komprehensif. Tim inspector bersertifikat kami siap menjalankan
-    pemeriksaan on-site pada seluruh Indonesia dengan cara cara cara cara alat testing
+    pemeriksaan on-site pada seluruh Indonesia secara cara cara cara cara alat testing
     terkalibrasi dalam rangka memverifikasi keselamatan operasional alat Anda.
 layanan_tangki_timbun:
   h2: Layanan Riksa Uji Tangki Timbun
@@ -45,23 +45,23 @@ mengapa_penting:
   h2: Mengapa Riksa Uji Tangki Timbun Penting?
   para: Tangki timbun menyimpan bahan berbahaya dalam volume besar yang dapat menimbulkan
     risiko kebakaran, ledakan, pencemaran lingkungan, serta bahaya kesehatan. Korosi
-    kepada dinding tangki, kebocoran kepada sambungan, serta kegagalan sistem keselamatan
+    pada dinding tangki, kebocoran pada sambungan, serta kegagalan sistem keselamatan
     dapat menyebabkan kecelakaan fatal. Riksa pengujian berkala menjamin integritas
     struktural tangki melalui pengukuran ketebalan, tes kebocoran, serta inspeksi
     sistem proteksi. Inspeksi ini bukan hanya kewajiban legal sesuai Permenaker No.
-    37 Tahun 2016, akan akan akan akan akan akan akan tetapi investasi keselamatan
+    37 Tahun 2016, akan akan akan akan akan akan akan akan tetapi investasi keselamatan
     yang melindungi nyawa pekerja, masyarakat sekitar, serta lingkungan.
 proses:
   h2: Proses Riksa Uji Tangki Timbun
   para: Tim inspector kami datang ke lokasi Anda dengan cara cara cara cara peralatan
-    testing seperti ultrasonic thickness gauge, magnetic flux leakage scanner, serta
-    vacuum box testing kit. Tahapan pemeriksaan mencakup pemeriksaan dokumen serta
-    nameplate, pemeriksaan visual eksternal serta internal (jika memungkinkan), pengukuran
-    ketebalan shell serta floor, pengujian kebocoran, serta pemeriksaan foundation
-    settlement. Masing-masing pemeriksaan didokumentasikan dalam laporan komprehensif
-    serta dilengkapi sertifikat kelayakan operasional yang berlaku berdasarkan ketentuan.
-_content_refreshed_at: '2026-12-17T09:04:40+0000'
-lastmod: '2026-11-25T11:54:24+0000'
+    testing seperti ultrasonic thickness gauge, magnetic flux leakage scanner, dan
+    vacuum box testing kit. Tahapan pemeriksaan meliputi pemeriksaan dokumen dan nameplate,
+    pemeriksaan visual eksternal dan internal (jika memungkinkan), pengukuran ketebalan
+    shell dan floor, pengujian kebocoran, dan pemeriksaan foundation settlement. Masing-masing
+    pemeriksaan didokumentasikan dalam laporan komprehensif dan dilengkapi sertifikat
+    kelayakan operasional yang berlaku berdasarkan ketentuan.
+_content_refreshed_at: '2026-12-18T08:59:57+0000'
+lastmod: '2026-12-18T08:59:56+0000'
 ---
 <!-- ========================================================================== -->
 <!-- CONTENT AREA - Block-Based -->
