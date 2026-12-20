@@ -201,19 +201,23 @@
     ]
   },
   "riksa-uji-forklift.md": {
-    "date": "2026-12-18",
+    "date": "2026-12-20",
     "changes": 19,
     "words": [
-      "segenap→seluruh",
-      "serta→dan",
-      "kepada→pada",
-      "dan→serta",
       "daripada→dari",
-      "komponen→bagian",
-      "Pemeriksaan→Inspeksi",
+      "inspeksi→pengecekan",
+      "berdasarkan→sesuai",
+      "memastikan→menjamin",
+      "serta→dan",
+      "perkakas→peralatan",
+      "bagian→elemen",
+      "kepada→pada",
+      "keadaan→situasi",
+      "standar→kriteria",
       "menjamin→memverifikasi",
-      "dilaksanakan→dijalankan",
-      "semua→segenap"
+      "pengecekan→pemeriksaan",
+      "secara→dengan cara",
+      "termasuk→mencakup"
     ]
   },
   "riksa-uji-pesawat-uap-bejana-tekan.md": {
@@ -308,20 +312,22 @@
     ]
   },
   "riksa-uji-overhead-crane.md": {
-    "date": "2026-11-29",
+    "date": "2026-12-20",
     "changes": 19,
     "words": [
-      "dari→daripada",
-      "seluruh→semua",
-      "inspeksi→pengecekan",
-      "kepada→pada",
-      "dengan→secara",
-      "terhadap→kepada",
-      "dan→serta",
-      "Pemeriksaan→Inspeksi",
+      "daripada→dari",
       "serta→dan",
-      "limit→ambang",
-      "acuan→standar"
+      "bertujuan→dimaksudkan",
+      "beroperasi→berfungsi",
+      "secara→dengan cara",
+      "kepada→pada",
+      "komponen→bagian",
+      "kondisi→keadaan",
+      "dan→serta",
+      "ambang→batas",
+      "Terhadap→Kepada",
+      "dilakukan→dilaksanakan",
+      "Secara→Dengan cara"
     ]
   },
   "riksa-uji-boiler.md": {
@@ -380,23 +386,25 @@
     ]
   },
   "riksa-uji-crawler-crane.md": {
-    "date": "2026-12-07",
+    "date": "2026-12-20",
     "changes": 19,
     "words": [
-      "dan→serta",
-      "seluruh→semua",
-      "pada→terhadap",
-      "serta→dan",
-      "standar→kriteria",
       "semua→segenap",
-      "bagian→elemen",
-      "termasuk→mencakup",
+      "serta→dan",
+      "terhadap→kepada",
+      "perihal→mengenai",
+      "mencukupi→memenuhi",
+      "memverifikasi→memastikan",
+      "elemen→komponen",
+      "segenap→seluruh",
+      "keadaan→situasi",
       "Pemeriksaan→Inspeksi",
-      "Inspeksi→Pengecekan",
-      "menjamin→memverifikasi",
-      "kepada→pada",
-      "daripada→dari",
-      "sehingga→hingga"
+      "situasi→kondisi",
+      "seluruh→semua",
+      "dan→serta",
+      "dijalankan→dilakukan",
+      "pada→terhadap",
+      "dari→daripada"
     ]
   },
   "riksa-uji-dongkrak-hidrolik.md": {
@@ -592,18 +600,19 @@
     ]
   },
   "tanur.md": {
-    "date": "2026-12-10",
+    "date": "2026-12-20",
     "changes": 10,
     "words": [
-      "inspeksi→pengecekan",
+      "meliputi→termasuk",
+      "pengecekan→pemeriksaan",
       "mencakup→meliputi",
-      "atau→maupun",
-      "dipakai→dimanfaatkan",
-      "peralatan→alat",
-      "melakukan→melaksanakan",
-      "memastikan→menjamin",
-      "Tahapan→Prosedur",
-      "meliputi→termasuk"
+      "sesuai→berdasarkan",
+      "dari→daripada",
+      "dan→serta",
+      "amat→sungguh",
+      "perkakas→peralatan",
+      "Prosedur→Proses",
+      "peralatan→alat"
     ]
   },
   "riksa-uji-gondola.md": {

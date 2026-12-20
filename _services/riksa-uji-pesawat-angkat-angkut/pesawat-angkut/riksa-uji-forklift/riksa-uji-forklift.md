@@ -1,14 +1,13 @@
 ---
 layout: node/node--service
 title: Riksa Uji Forklift
-description: Riksa uji forklift adalah inspeksi dan pengujian keselamatan forklift
-  oleh PJK3 resmi Kemenaker dalam rangka mendapatkan SIA/SILO/Suket K3 daripada Disnaker.
-  Layanan inspeksi K3 seluruh Indonesia.
+description: Riksa uji forklift adalah pengecekan dan pengujian keselamatan forklift
+  oleh PJK3 resmi Kemenaker dalam rangka mendapatkan SIA/SILO/Suket K3 dari Disnaker.
+  Layanan pengecekan K3 seluruh Indonesia.
 para_1: Riksa uji forklift merupakan inspeksi serta pengujian keselamatan pada forklift
-  yang wajib dilaksanakan secara cara cara berkala berdasarkan Peraturan Menteri Ketenagakerjaan
-  Nomor 8 Tahun 2020. Pemeriksaan ini dimaksudkan dalam rangka memastikan forklift
-  berfungsi secara cara cara aman serta berdasarkan kriteria keselamatan kerja yang
-  berlaku.
+  yang wajib dilaksanakan secara cara cara berkala sesuai Peraturan Menteri Ketenagakerjaan
+  Nomor 8 Tahun 2020. Pemeriksaan ini dimaksudkan dalam rangka menjamin forklift berfungsi
+  secara cara cara aman serta sesuai kriteria keselamatan kerja yang berlaku.
 permalink: "/layanan/riksa-uji-pesawat-angkat-angkut/pesawat-angkut/riksa-uji-forklift/"
 category: Riksa Uji Pesawat Angkat Angkut
 sub_category: Pesawat Angkut
@@ -45,31 +44,31 @@ custom_schema:
 - schema/schema--service-reviews.html
 intro:
   name: Layanan Riksa Uji Forklift Profesional
-  para: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan serta Kesehatan
+  para: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan dan Kesehatan
     Kerja) yang telah mendapat izin resmi dari Kementerian Ketenagakerjaan RI, menyediakan
     layanan riksa pengujian forklift yang komprehensif secara cara cara cara cara
-    cara cara tim inspector bersertifikat serta perkakas testing yang terkalibrasi.
+    cara cara tim inspector bersertifikat dan peralatan testing yang terkalibrasi.
   subsections:
   - h3: Dasar Hukum dan Standar Keselamatan
     para: Masing-masing inspeksi riksa pengujian forklift yang kami lakukan mengacu
-      pada regulasi serta standar keselamatan kerja yang berlaku pada Indonesia, memverifikasi
-      kepatuhan penuh pada peraturan pemerintah.
+      pada regulasi serta kriteria keselamatan kerja yang berlaku pada Indonesia,
+      memverifikasi kepatuhan penuh pada peraturan pemerintah.
     subsections:
     - h4: Permenaker No. 8 Tahun 2020
       para: Peraturan Menteri Ketenagakerjaan Nomor 8 Tahun 2020 tentang Keselamatan
         dan Kesehatan Kerja Pesawat Angkat dan Angkut mewajibkan masing-masing forklift
-        menjalani riksa uji berkala dalam rangka menjamin kelayakan operasional.
+        menjalani riksa uji berkala dalam rangka memverifikasi kelayakan operasional.
     - h4: SNI dan Standar Internasional
       para: Terhadap samping mengacu pada peraturan nasional, kami juga menerapkan
         standar SNI dan referensi internasional seperti OSHA dan ANSI dalam rangka
-        memastikan kualitas pengecekan terbaik.
+        memastikan kualitas pemeriksaan terbaik.
   - h3: Tim Inspector Bersertifikat
     para: Inspector kami mempunyai sertifikasi resmi dari Kementerian Ketenagakerjaan
       RI dan pengalaman bertahun-tahun dalam bidang pemeriksaan K3. Masing-masing
-      pemeriksaan dijalankan secara cara profesionalisme tinggi dan menghasilkan sertifikat
-      yang diakui secara cara nasional.
+      pemeriksaan dijalankan dengan cara cara profesionalisme tinggi dan menghasilkan
+      sertifikat yang diakui dengan cara cara nasional.
   - h3: Cakupan Layanan Nasional
-    para: Kami melayani bermacam-macam jenis forklift termasuk counterbalance, reach
+    para: Kami melayani bermacam-macam jenis forklift mencakup counterbalance, reach
       truck, serta stacker terhadap segenap Indonesia. Secara cara jaringan inspector
       yang luas, kami siap menjalankan pengecekan on-site terhadap lokasi Anda.
 jenis_alat:
@@ -103,25 +102,25 @@ jenis_alat:
     lebih lanjut.
 komponen_inspeksi:
   name: Komponen yang Diperiksa
-  description: Inspeksi menyeluruh kepada seluruh bagian keselamatan forklift
+  description: Inspeksi menyeluruh pada seluruh elemen keselamatan forklift
   items:
   - name: Sistem Hidrolik
-    description: Silinder, selang, katup kontrol, serta oli hidrolik
+    description: Silinder, selang, katup kontrol, dan oli hidrolik
     icon: bi-droplet-half
   - name: Sistem Pengereman
-    description: Service brake, parking brake, serta emergency brake
+    description: Service brake, parking brake, dan emergency brake
     icon: bi-sign-stop
   - name: Mast dan Fork
-    description: Struktur mast, rantai angkat, dan keadaan garpu
+    description: Struktur mast, rantai angkat, dan situasi garpu
     icon: bi-arrows-vertical
   - name: Sistem Kemudi
-    description: Steering wheel, power steering, serta responsivitas
+    description: Steering wheel, power steering, dan responsivitas
     icon: bi-arrows-move
   - name: Komponen Keselamatan
-    description: Lampu, klakson, seat belt, serta overhead guard
+    description: Lampu, klakson, seat belt, dan overhead guard
     icon: bi-shield-check
   - name: Sistem Elektrikal
-    description: Baterai, kabel, serta panel kontrol
+    description: Baterai, kabel, dan panel kontrol
     icon: bi-plug
 proses_inspeksi:
   name: Proses Riksa Uji Forklift
@@ -271,5 +270,5 @@ faq_riksa_uji:
     answer: Sertifikat riksa uji forklift berlaku selama 1 (satu) tahun sejak tanggal
       penerbitan. Setelah masa berlaku habis, forklift wajib dilakukan riksa uji ulang
       untuk memperbarui sertifikat dan memastikan kelayakan operasional.
-lastmod: '2026-12-18T08:59:56+0000'
+lastmod: '2026-12-20T08:54:04+0000'
 ---
