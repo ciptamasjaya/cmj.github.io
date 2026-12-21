@@ -99,18 +99,18 @@
     ]
   },
   "2025-05-20-pjk3-terdekat-08568258841.md": {
-    "date": "2026-12-04",
+    "date": "2026-12-21",
     "changes": 13,
     "words": [
+      "seluruh→semua",
+      "terhadap→kepada",
       "pada→terhadap",
-      "segenap→seluruh",
-      "kepada→pada",
-      "dengan→secara",
-      "dan→serta",
-      "prosedur→proses",
-      "daripada→dari",
       "secara→dengan cara",
-      "inspeksi→pengecekan"
+      "pengecekan→pemeriksaan",
+      "serta→dan",
+      "hingga→sampai",
+      "dengan→secara",
+      "meliputi→termasuk"
     ]
   },
   "2025-05-22-pjk3-jakarta-selatan.md": {
@@ -353,14 +353,14 @@
     ]
   },
   "2024-09-12-mengapa-forklift-hyster-h50ft-ideal-untuk-aplikasi-luar-ruangan.md": {
-    "date": "2026-12-09",
+    "date": "2026-12-21",
     "changes": 6,
     "words": [
-      "mencakup→meliputi",
-      "dan→serta",
-      "mengenai→tentang",
-      "inspeksi→pengecekan",
-      "meliputi→termasuk"
+      "serta→dan",
+      "meliputi→termasuk",
+      "tentang→perihal",
+      "termasuk→mencakup",
+      "pengecekan→pemeriksaan"
     ]
   },
   "riksa-uji-chain-block.md": {
@@ -541,18 +541,18 @@
     ]
   },
   "mesin-produksi.md": {
-    "date": "2026-12-07",
+    "date": "2026-12-21",
     "changes": 10,
     "words": [
-      "serta→dan",
-      "inspeksi→pengecekan",
       "mencakup→meliputi",
-      "pada→terhadap",
-      "perkakas→peralatan",
-      "dan→serta",
-      "menjamin→memverifikasi",
-      "dengan→secara",
-      "termasuk→mencakup"
+      "pengecekan→pemeriksaan",
+      "sesuai→berdasarkan",
+      "prosedur→proses",
+      "serta→dan",
+      "memverifikasi→memastikan",
+      "atau→maupun",
+      "tetapi→akan tetapi",
+      "peralatan→alat"
     ]
   },
   "penggerak-mula.md": {
