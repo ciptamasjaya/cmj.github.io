@@ -3,7 +3,7 @@ layout: node/node--inspection-report
 title: Riksa Uji Boiler John Thompson - ACTOM (Pty) Ltd Nomor Seri 74910
 date: 2024-10-16
 description: Laporan temuan riksa uji boiler John Thompson - ACTOM (Pty) Ltd nomor
-  seri 74910 termasuk pengecekan visual, uji operasional, teknis, dan NDT.
+  seri 74910 mencakup pengecekan visual, uji operasional, teknis, serta NDT.
 header_bg: "#1a5276"
 report_number: CMJ/RU/2024/1016-001
 inspection_date: 2024-10-16
@@ -64,15 +64,15 @@ video:
 paragraphs:
 - <strong><a href="/2024/08/26/jasa-riksa-uji-boiler/">Riksa Uji Boiler</a></strong>
   adalah proses inspeksi serta pengujian menyeluruh kepada <strong>boiler</strong>
-  dalam rangka menjamin bahwa alat tersebut beroperasi dengan cara cara cara aman
+  dalam rangka menjamin bahwa perkakas tersebut beroperasi dengan cara cara cara aman
   serta sesuai acuan keselamatan kerja yang berlaku. Tahapan ini meliputi berbagai
   proses, seperti inspeksi visual, pengujian teknis, serta pengujian non-destruktif
-  dalam rangka mendeteksi kerusakan internal yang tidak terlihat. Riksa uji ini amat
+  dalam rangka mendeteksi kerusakan internal yang tidak terlihat. Riksa uji ini sungguh
   krusial dijalankan dengan cara cara cara cara berkala dalam rangka menjaga keselamatan
   operator serta efisiensi operasional boiler, terutama kepada sektor industri serta
   pembangkit listrik.
-- "<strong>Riksa Uji Boiler merupakan</strong> proses inspeksi dan pengujian komprehensif
-  yang ditujukan dalam rangka menjamin bahwa boiler bekerja sesuai secara cara cara
+- "<strong>Riksa Uji Boiler merupakan</strong> proses pengecekan dan pengujian komprehensif
+  yang bertujuan dalam rangka menjamin bahwa boiler bekerja sesuai secara cara cara
   kriteria keselamatan dan operasional yang ditetapkan. Uji ini mencakup evaluasi
   terhadap beragam aspek vital, seperti ketebalan material, keadaan sambungan pipa,
   efisiensi pembakaran, dan fungsi sistem pengaman dan kontrol otomatis. Seluruh aspek
@@ -81,32 +81,32 @@ paragraphs:
 - Proses ini juga meliputi uji non-destruktif (NDT), seperti <strong>thickness test</strong>,
   dalam rangka memeriksa ketebalan dinding serta pipa tanpa merusak komponen boiler.
   Pada samping itu, dijalankan juga uji operasional dalam rangka melihat apakah boiler
-  dapat beroperasi optimal dalam situasi beban penuh. Semua temuan uji ini kemudian
+  dapat beroperasi optimal dalam kondisi beban penuh. Semua outcome uji ini kemudian
   dianalisis dalam rangka memberikan penilaian akhir tentang kelayakan boiler dalam
   rangka dimanfaatkan.
 - Riksa Uji Boiler juga mencakup dalam <strong><a href="/layanan/riksa-pengujian-pesawat-uap-serta-bejana-tekan/">Riksa
-  Uji Pesawat Uap serta Bejana Tekan</a></strong>, yang merupakan kategori peralatan-peralatan
-  bertekanan tinggi yang harus diawasi ketat. Perkakas-peralatan ini, seperti <strong>boiler</strong>
-  yang dipakai oleh <strong>John Thompson - ACTOM (Pty) Ltd</strong> dengan cara cara
+  Uji Pesawat Uap serta Bejana Tekan</a></strong>, yang merupakan kategori alat-alat
+  bertekanan tinggi yang harus diawasi ketat. Perkakas-alat ini, seperti <strong>boiler</strong>
+  yang dipakai oleh <strong>John Thompson - ACTOM (Pty) Ltd</strong> secara cara cara
   cara cara cara cara nomor seri 74910, memerlukan perhatian khusus supaya tidak terjadi
   kegagalan fungsi yang bisa membahayakan operasional serta keselamatan kerja.
 section_glossary:
   title: Istilah dan Definisi
-  intro: Sebelum membahas lebih lanjut tentang Riksa Uji Boiler John Thompson - ACTOM
+  intro: Sebelum membahas lebih lanjut perihal Riksa Uji Boiler John Thompson - ACTOM
     (Pty) Ltd nomor seri 74910, penting dalam rangka memahami beberapa istilah yang
-    sering dimanfaatkan dalam konteks keselamatan kerja dan prosedur pemeriksaan ini.
+    sering dimanfaatkan dalam konteks keselamatan kerja dan prosedur inspeksi ini.
   terms:
   - term: PJK3
     definition: <strong><a href="/about/pjk3/">PJK3 adalah</a></strong> singkatan
       dari <strong>Perusahaan Jasa Keselamatan dan Kesehatan Kerja</strong>, yaitu
-      perusahaan yang berwenang dalam rangka menyediakan layanan tes, pengecekan,
+      perusahaan yang berwenang dalam rangka menyediakan layanan tes, pemeriksaan,
       pelatihan, dan konsultasi terkait keselamatan dan kesehatan kerja (K3). Perusahaan
       ini, seperti <strong>PT. Cipta Mas Jaya</strong>, dilisensikan oleh pemerintah
       dalam rangka menjalankan riksa uji terhadap peralatan teknis, termasuk boiler,
       dan menjamin peralatan tersebut memenuhi kriteria keselamatan yang berlaku.
   - term: Riksa Uji
     definition: <strong><a href="/about/riksa-uji/">Riksa Uji</a></strong> adalah
-      tahapan pemeriksaan teknis secara cara cara menyeluruh kepada alat industri
+      prosedur pemeriksaan teknis secara cara cara menyeluruh kepada alat industri
       yang melibatkan pengujian operasional, teknis, dan visual guna memverifikasi
       alat tersebut dalam keadaan baik dan aman dalam rangka dimanfaatkan. Prosedur
       ini krusial dalam rangka mencegah kegagalan fungsi dan menjaga efisiensi alat
@@ -121,13 +121,13 @@ section_glossary:
       <strong>PJK3 Riksa Pengujian</strong> mempunyai kewenangan dalam rangka melaksanakan
       pengujian kepada alat-alat seperti <strong>boiler John Thompson - ACTOM (Pty)
       Ltd nomor seri 74910</strong>, guna memverifikasi alat tersebut berdasarkan
-      dengan cara cara kriteria keselamatan yang ditetapkan dan siap dimanfaatkan
-      dalam operasional industri.
+      dengan cara cara kriteria keselamatan yang ditetapkan dan siap digunakan dalam
+      operasional industri.
   - term: PT. Cipta Mas Jaya sebagai PJK3 Riksa Uji
     definition: <strong>PT. Cipta Mas Jaya</strong> adalah perusahaan yang tersertifikasi
       sebagai <strong><a href="/">PJK3 Riksa Uji</a></strong>, yang memiliki otoritas
       untuk melaksanakan inspeksi serta pengujian teknis terhadap bermacam-macam perkakas
-      industri, mencakup <strong>boiler</strong>. Dengan cara sertifikasi resmi dari
+      industri, mencakup <strong>boiler</strong>. Secara cara sertifikasi resmi dari
       pemerintah, PT. Cipta Mas Jaya bertanggung jawab menjamin bahwa masing-masing
       perkakas yang dites, seperti <strong>boiler John Thompson - ACTOM (Pty) Ltd
       nomor seri 74910</strong>, memenuhi semua persyaratan keselamatan serta kesehatan
@@ -135,7 +135,7 @@ section_glossary:
       visual, pengujian operasional, serta pengujian teknis yang menyeluruh untuk
       menjamin perkakas dapat beroperasi dengan bagus serta aman.
   - term: Inspeksi
-    definition: "<strong>Pemeriksaan adalah</strong> tahapan inspeksi yang dilaksanakan
+    definition: "<strong>Pemeriksaan adalah</strong> tahapan inspeksi yang dijalankan
       terhadap alat industri untuk memverifikasi bahwa setiap elemen beroperasi berdasarkan
       dengan cara standar keselamatan serta tidak menimbulkan risiko untuk lingkungan
       kerja. Dalam konteks <strong>boiler</strong>, inspeksi bertujuan untuk mendeteksi
@@ -147,7 +147,7 @@ section_glossary:
     definition: "<strong>Pengecekan K3 adalah</strong> pengecekan yang dilaksanakan
       dalam kerangka <strong>Keselamatan serta Kesehatan Kerja (K3)</strong> dalam
       rangka memverifikasi bahwa masing-masing alat, meliputi <strong>boiler</strong>,
-      memenuhi persyaratan keselamatan yang ditetapkan oleh peraturan pemerintah.
+      mencukupi persyaratan keselamatan yang ditetapkan oleh peraturan pemerintah.
       Tujuan daripada pemeriksaan K3 adalah dalam rangka mengidentifikasi serta memitigasi
       potensi bahaya yang mungkin muncul selama operasional alat, sampai dapat mencegah
       terjadinya kecelakaan kerja serta kerugian operasional. Pengecekan ini meliputi
@@ -157,19 +157,19 @@ section_glossary:
       oleh perusahaan tersertifikasi seperti <strong>PT. Cipta Mas Jaya</strong> dalam
       rangka memverifikasi bahwa peralatan industri memenuhi standar keselamatan yang
       ditetapkan. Dalam konteks <strong>boiler</strong>, jasa pengecekan K3 termasuk
-      pengecekan menyeluruh pada sistem pemanas, tekanan, dan bagian struktural boiler,
-      dalam rangka memverifikasi peralatan tersebut dapat berfungsi dengan cara cara
-      aman dan efisien. PT. Cipta Mas Jaya menyediakan layanan pengecekan ini dalam
-      rangka mendukung industri dalam memelihara keselamatan kerja dan mematuhi regulasi
-      pemerintah.
+      pengecekan menyeluruh terhadap sistem pemanas, tekanan, dan bagian struktural
+      boiler, dalam rangka memverifikasi peralatan tersebut dapat berfungsi dengan
+      cara cara aman dan efisien. PT. Cipta Mas Jaya menyediakan layanan pengecekan
+      ini dalam rangka mendukung industri dalam memelihara keselamatan kerja dan mematuhi
+      regulasi pemerintah.
   - term: Deskripsi Lokasi Penelitian
     definition: Lokasi terhadap mana <strong>Riksa Uji Boiler John Thompson - ACTOM
       (Pty) Ltd nomor seri 74910</strong> dilakukan merupakan area industri yang memiliki
-      peralatan boiler sebagai salah satu komponen krusial dalam tahapan produksinya.
-      Keadaan lingkungan kerja terhadap lokasi ini memungkinkan dilakukannya tes yang
-      menyeluruh, termasuk tes teknis serta tes non-destruktif. Masing-masing detail
-      mengenai lokasi, kondisi lapangan, serta jenis operasi yang dilakukan terhadap
-      lokasi tersebut akan menjadi faktor krusial dalam tahapan <strong>Riksa Uji</strong>,
+      alat boiler sebagai salah satu komponen krusial dalam tahapan produksinya. Keadaan
+      lingkungan kerja terhadap lokasi ini memungkinkan dilakukannya tes yang menyeluruh,
+      termasuk tes teknis serta tes non-destruktif. Masing-masing detail mengenai
+      lokasi, kondisi lapangan, serta jenis operasi yang dilakukan terhadap lokasi
+      tersebut akan menjadi faktor krusial dalam tahapan <strong>Riksa Uji</strong>,
       dalam rangka menjamin bahwa <strong>boiler</strong> ini siap dimanfaatkan secara
       aman serta efektif.
 data_umum:
@@ -229,9 +229,9 @@ section_intro:
   - Memberikan rekomendasi pemeliharaan dan perbaikan jika diperlukan
 section_visual:
   title: Pemeriksaan Visual Boiler John Thompson Seri 74910
-  intro: Pengecekan visual dilaksanakan terhadap bermacam-macam bagian boiler dalam
-    rangka mendeteksi kerusakan atau keausan yang terlihat dengan cara cara cara cara
-    cara langsung.
+  intro: Pengecekan visual dilaksanakan kepada bermacam-macam bagian boiler dalam
+    rangka mendeteksi kerusakan maupun keausan yang terlihat dengan cara cara cara
+    cara cara langsung.
   items:
   - component: Dinding luar boiler
     result: Tidak ditemukan retakan atau deformasi
@@ -257,12 +257,12 @@ section_visual:
     result: Beberapa bagian mulai aus
     condition: perlu_perhatian
     notes: Perlu penggantian di area tertentu
-  summary: Dengan cara cara cara cara cara cara cara cara cara umum situasi visual
-    boiler dalam situasi baik dengan cara cara cara cara cara cara cara cara beberapa
+  summary: Secara cara cara cara cara cara cara cara cara cara umum situasi visual
+    boiler dalam situasi bagus dengan cara cara cara cara cara cara cara cara beberapa
     area yang memerlukan perhatian dalam rangka perawatan preventif.
 section_operational:
   title: Pengujian Operasional Boiler John Thompson Seri 74910
-  intro: Uji operasional dilakukan dalam rangka memverifikasi bahwa boiler bekerja
+  intro: Uji operasional dilaksanakan dalam rangka memverifikasi bahwa boiler beroperasi
     berdasarkan dengan cara cara cara cara cara cara cara spesifikasi teknis dan mampu
     mempertahankan suhu dan tekanan yang tepat selama operasional.
   procedure:
@@ -304,12 +304,12 @@ section_operational:
     standard: Normal
     status: lulus
     notes: Trip pada 11.5 Bar
-  summary: Boiler mampu menjaga tekanan dan suhu kepada rentang yang diharapkan. Semua
-    sistem kontrol dan pengaman berfungsi dengan cara cara cara cara cara cara bagus.
+  summary: Boiler mampu menjaga tekanan dan suhu kepada rentang yang diharapkan. Segenap
+    sistem kontrol dan pengaman berfungsi dengan cara cara cara cara cara cara baik.
 section_technical:
   title: Pengujian Teknis Boiler John Thompson Seri 74910
-  intro: Pengujian teknis dilakukan dalam rangka mengevaluasi kondisi struktural serta
-    mekanis dari boiler, mencakup pengukuran ketebalan dinding, kondisi sambungan
+  intro: Pengujian teknis dilaksanakan dalam rangka mengevaluasi kondisi struktural
+    serta mekanis dari boiler, meliputi pengukuran ketebalan dinding, kondisi sambungan
     pipa, serta sistem kontrol.
   procedure:
   - Pengukuran ketebalan dinding boiler menggunakan alat pengukur ultrasonik
@@ -347,12 +347,12 @@ section_technical:
     standard: Normal
     status: lulus
     notes: Respons < 2 detik
-  summary: Segenap komponen teknis memenuhi acuan yang diperlukan. Tidak dijumpai
+  summary: Segenap komponen teknis memenuhi acuan yang dibutuhkan. Tidak terdapat
     masalah teknis signifikan.
 section_ndt:
   title: Pengujian Non-Destruktif (Thickness Test) Boiler John Thompson Seri 74910
-  intro: Uji non-destruktif memakai teknologi ultrasonik dalam rangka memeriksa ketebalan
-    dinding dan komponen tanpa merusak struktur boiler.
+  intro: Uji non-destruktif memanfaatkan teknologi ultrasonik dalam rangka memeriksa
+    ketebalan dinding serta komponen tanpa merusak struktur boiler.
   method: Pengukuran ketebalan menggunakan alat Ultrasonic Thickness Gauge pada titik-titik
     kritis yang sering terkena panas dan tekanan tinggi.
   items:
@@ -391,21 +391,21 @@ section_ndt:
     result: '11.6'
     standard: '9.0'
     status: lulus
-  summary: Semua temuan pengukuran ketebalan berada pada atas acuan minimum. Tidak
-    terdapat tanda-tanda penipisan material yang signifikan.
+  summary: Semua temuan pengukuran ketebalan berada terhadap atas standar minimum.
+    Tidak terdapat tanda-tanda penipisan material yang signifikan.
 section_hydrotest:
   title: Pengujian Hidrostatik (Hydrotest) Boiler John Thompson Seri 74910
   intro: Pengujian hidrostatik dilakukan dalam rangka menjamin integritas struktural
-    serta kekuatan bejana tekan secara cara cara cara cara cara cara cara memberikan
+    dan kekuatan bejana tekan dengan cara cara cara cara cara cara cara cara memberikan
     tekanan pengujian yang lebih tinggi dari tekanan kerja normal.
   working_pressure: 10.5 Bar
   test_pressure: 17.2 Bar (1.5x)
   duration: 25 Menit
   method: Pengujian hidrostatik dilakukan dengan cara cara cara cara mengisi boiler
-    dengan cara cara cara cara air hingga penuh, kemudian memberikan tekanan dengan
-    cara cara cara cara bertahap hingga mencapai tekanan pengujian 1.5 kali tekanan
+    dengan cara cara cara cara air sampai penuh, kemudian memberikan tekanan dengan
+    cara cara cara cara bertahap sampai mencapai tekanan pengujian 1.5 kali tekanan
     kerja. Tekanan dipertahankan selama 30 menit sambil dilakukan pengecekan visual
-    kepada kebocoran maupun deformasi kepada segenap bagian.
+    kepada kebocoran maupun deformasi kepada segenap elemen.
   steps:
   - name: Persiapan Alat dan Kondisi Awal
     text: Siapkan pompa hidrostatik, pressure gauge terkalibrasi, dan pastikan semua
@@ -484,9 +484,9 @@ section_hydrotest:
       yang berlaku.
 section_safety_valve:
   title: Pengujian Safety Valve Boiler John Thompson Seri 74910
-  intro: Tes safety valve dilaksanakan dalam rangka memverifikasi katup pengaman bekerja
-    dengan cara cara cara bagus serta dapat melepaskan tekanan berlebih kepada set
-    pressure yang telah ditentukan.
+  intro: Tes safety valve dilaksanakan dalam rangka memverifikasi katup pengaman beroperasi
+    dengan cara cara cara bagus dan dapat melepaskan tekanan berlebih kepada set pressure
+    yang telah ditentukan.
   total_units: 2
   steps:
   - name: Persiapan dan Pemeriksaan Visual
@@ -558,8 +558,8 @@ section_analysis:
   intro: Setelah melakukan bermacam-macam tes terhadap <strong>Boiler John Thompson
     - ACTOM (Pty) Ltd nomor seri 74910</strong>, tahap analisis dijalankan dalam rangka
     mengevaluasi data yang terkumpul. Analisis ini dimaksudkan dalam rangka memberikan
-    wawasan lebih dalam tentang keadaan boiler, performa operasional, serta identifikasi
-    potensi masalah maupun area yang membutuhkan pemeliharaan lebih lanjut. Analisis
+    wawasan lebih dalam tentang situasi boiler, performa operasional, serta identifikasi
+    potensi masalah atau area yang membutuhkan pemeliharaan lebih lanjut. Analisis
     data dijalankan terhadap temuan dari pengecekan visual, tes operasional, tes teknis,
     tes non-destruktif, serta tes beban.
   analyses:
@@ -761,5 +761,5 @@ section_conclusion:
     bukan data hasil pengukuran sebenarnya.
   - Untuk informasi lebih lanjut mengenai layanan riksa uji boiler dan peralatan industri
     lainnya, silakan <a href="/contact/">hubungi kami</a>.
-lastmod: '2026-12-18T08:59:56+0000'
+lastmod: '2026-12-22T09:42:57+0000'
 ---

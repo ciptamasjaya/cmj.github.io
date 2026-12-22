@@ -2,9 +2,9 @@
 layout: node/node--riksa-uji
 title: Riksa Uji Overhead Crane
 rating_id: riksa-uji-overhead-crane
-description: Riksa pengujian overhead crane adalah pemeriksaan serta pengujian keselamatan
-  crane jembatan dalam rangka menjamin operasional aman berdasarkan standar K3 serta
-  Permenaker.
+description: Riksa pengujian overhead crane adalah pemeriksaan dan pengujian keselamatan
+  crane jembatan dalam rangka memverifikasi operasional aman berdasarkan standar K3
+  dan Permenaker.
 keywords: riksa uji overhead crane, jasa riksa uji crane, inspeksi crane, crane jembatan,
   pesawat angkat, PJK3, sertifikasi K3, uji beban crane
 content_intro:
@@ -69,15 +69,15 @@ images:
     tahapan penting dalam riksa uji K3 pesawat angkat untuk memastikan kapasitas angkat
     aman
 related_service: "/layanan/riksa-uji-pesawat-angkat-angkut/pesawat-angkat/riksa-uji-overhead-crane/"
-lastmod: '2026-12-10T17:30:18+0000'
+lastmod: '2026-12-22T09:42:57+0000'
 section_hero:
   title: Butuh Layanan Riksa Uji Overhead Crane
   theme: orange
   area: Seluruh Indonesia
   description: PT. Cipta Mas Jaya adalah PJK3 resmi berlisensi Kemenaker yang melayani
-    pemeriksaan dan uji overhead crane secara cara cara cara cara cara cara cara cara
-    profesional. Dapatkan sertifikat kelayakan operasi dalam rangka crane jembatan
-    Anda.
+    pemeriksaan serta uji overhead crane dengan cara cara cara cara cara cara cara
+    cara cara profesional. Dapatkan sertifikat kelayakan operasi dalam rangka crane
+    jembatan Anda.
   label_wilayah: 'Melayani Wilayah:'
   wilayah_layanan:
   - Jabodetabek
@@ -715,9 +715,9 @@ section_conclusion:
   title: Kesimpulan
   icon: bi-check2-square
   intro: "<a href='https://maps.app.goo.gl/KwFSALZKY9WMrK5C6'>Riksa uji overhead crane</a>
-    merupakan langkah krusial dalam rangka memverifikasi keselamatan dan efisiensi
+    merupakan langkah krusial dalam rangka memverifikasi keselamatan serta efisiensi
     operasional dalam penggunaan alat angkat ini. Tahapan riksa uji yang sistematis
-    dan rutin, mulai daripada persiapan sampai dokumentasi hasil, sangat krusial dalam
+    serta rutin, mulai daripada persiapan sampai dokumentasi hasil, amat krusial dalam
     rangka mengidentifikasi potensi masalah sebelum menyebabkan kecelakaan. Secara
     cara cara menjalankan riksa uji dengan cara cara cara berkala, perusahaan dapat:"
   highlights:

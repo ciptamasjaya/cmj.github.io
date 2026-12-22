@@ -23,42 +23,46 @@
     ]
   },
   "2024-10-16-riksa-uji-boiler-john-thompson-74910.md": {
-    "date": "2026-12-18",
+    "date": "2026-12-22",
     "changes": 44,
     "words": [
-      "inspeksi→pengecekan",
-      "meliputi→termasuk",
-      "mengenai→tentang",
-      "vital→penting",
-      "komponen→bagian",
-      "pada→terhadap",
-      "secara→dengan cara",
-      "bagus→baik",
-      "berfungsi→bekerja",
-      "menjamin→memverifikasi",
-      "beroperasi→berfungsi",
-      "dijalankan→dilakukan",
+      "termasuk→mencakup",
       "dan→serta",
-      "mencukupi→memenuhi",
-      "kriteria→acuan",
-      "menggunakan→memakai",
-      "elemen→komponen",
-      "kepada→pada",
-      "dijumpai→terdapat",
-      "dengan→secara",
-      "daripada→dari",
-      "semua→segenap",
+      "tentang→perihal",
+      "pemeriksaan→inspeksi",
+      "atau→maupun",
       "terhadap→kepada",
       "baik→bagus",
-      "pemeriksaan→inspeksi",
-      "dilaksanakan→dijalankan",
-      "prosedur→proses",
-      "agar→supaya",
-      "termasuk→mencakup",
-      "melaksanakan→menjalankan",
+      "Dengan→Secara",
+      "dilakukan→dilaksanakan",
+      "bekerja→beroperasi",
+      "bagus→baik",
+      "Semua→Segenap",
       "mencakup→meliputi",
-      "dipakai→dimanfaatkan",
-      "seluruh→semua"
+      "dijumpai→terdapat",
+      "diperlukan→dibutuhkan",
+      "memakai→memanfaatkan",
+      "acuan→standar",
+      "pada→terhadap",
+      "secara→dengan cara",
+      "serta→dan",
+      "hingga→sampai",
+      "bagian→elemen",
+      "keadaan→situasi",
+      "maupun→atau",
+      "alat→perkakas",
+      "amat→sungguh",
+      "ditujukan→bertujuan",
+      "inspeksi→pengecekan",
+      "temuan→outcome",
+      "situasi→kondisi",
+      "dengan→secara",
+      "peralatan→alat",
+      "pengecekan→pemeriksaan",
+      "tahapan→prosedur",
+      "dimanfaatkan→digunakan",
+      "dilaksanakan→dijalankan",
+      "memenuhi→mencukupi"
     ]
   },
   "2024-12-16-riksa-uji-forklift-caterpillar-ep20-5ss25am.md": {
@@ -99,46 +103,53 @@
     ]
   },
   "2025-05-20-pjk3-terdekat-08568258841.md": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "changes": 13,
     "words": [
-      "seluruh→semua",
-      "terhadap→kepada",
-      "pada→terhadap",
-      "secara→dengan cara",
-      "pengecekan→pemeriksaan",
-      "serta→dan",
-      "hingga→sampai",
+      "kepada→pada",
+      "semua→segenap",
       "dengan→secara",
-      "meliputi→termasuk"
+      "dari→daripada",
+      "terhadap→kepada",
+      "proses→tahapan",
+      "pemeriksaan→inspeksi",
+      "secara→dengan cara",
+      "dan→serta",
+      "serta→dan"
     ]
   },
   "2025-05-22-pjk3-jakarta-selatan.md": {
-    "date": "2026-12-04",
+    "date": "2026-12-22",
     "changes": 14,
     "words": [
-      "kepada→pada",
-      "seluruh→semua",
-      "serta→dan",
-      "segenap→seluruh",
-      "dan→serta",
-      "pemeriksaan→inspeksi",
       "pada→terhadap",
-      "atau→maupun"
+      "semua→segenap",
+      "pemeriksaan→inspeksi",
+      "alat→perkakas",
+      "serta→dan",
+      "inspeksi→pengecekan",
+      "tahapan→prosedur",
+      "sampai→sehingga",
+      "peralatan→alat",
+      "dari→daripada",
+      "dan→serta",
+      "Secara→Dengan cara"
     ]
   },
   "2025-05-24-pjk3-bekasi.md": {
-    "date": "2026-12-12",
+    "date": "2026-12-22",
     "changes": 14,
     "words": [
-      "kepada→pada",
-      "seluruh→semua",
-      "serta→dan",
+      "semua→segenap",
       "pada→terhadap",
-      "dan→serta",
-      "pengecekan→pemeriksaan",
-      "perkakas→peralatan",
-      "pemeriksaan→inspeksi"
+      "pemeriksaan→inspeksi",
+      "alat→perkakas",
+      "terhadap→kepada",
+      "serta→dan",
+      "prosedur→proses",
+      "peralatan→alat",
+      "inspeksi→pengecekan",
+      "meliputi→termasuk"
     ]
   },
   "2025-05-24-pjk3-semarang.md": {
@@ -281,15 +292,14 @@
     ]
   },
   "2024-08-26-riksa-uji-overhead-crane.md": {
-    "date": "2026-12-10",
+    "date": "2026-12-22",
     "changes": 6,
     "words": [
-      "sesuai→berdasarkan",
-      "pengecekan→pemeriksaan",
-      "peralatan→alat",
-      "Dengan→Secara",
-      "dengan→secara",
-      "serta→dan"
+      "menjamin→memverifikasi",
+      "serta→dan",
+      "sangat→amat",
+      "dan→serta",
+      "secara→dengan cara"
     ]
   },
   "riksa-uji-gantry-crane.md": {
@@ -585,18 +595,18 @@
     ]
   },
   "sistem-transmisi.md": {
-    "date": "2026-12-10",
+    "date": "2026-12-22",
     "changes": 10,
     "words": [
-      "pemeriksaan→inspeksi",
-      "termasuk→mencakup",
-      "berdasarkan→sesuai",
-      "pengecekan→pemeriksaan",
-      "menjamin→memverifikasi",
-      "tetapi→akan tetapi",
-      "terhadap→kepada",
-      "peralatan→alat",
-      "mencakup→meliputi"
+      "inspeksi→pengecekan",
+      "mencakup→meliputi",
+      "dan→serta",
+      "seluruh→semua",
+      "secara→dengan cara",
+      "kepada→pada",
+      "Pengecekan→Pemeriksaan",
+      "meliputi→termasuk",
+      "alat→perkakas"
     ]
   },
   "tanur.md": {
