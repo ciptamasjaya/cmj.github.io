@@ -1,9 +1,9 @@
 ---
 layout: page/page--service-subcategory
 title: Pesawat Angkat
-description: Jasa riksa uji serta pemeriksaan K3 pesawat angkat profesional meliputi
-  crane, hoist, gondola, manlift, scissor lift, serta peralatan pengangkat vertikal
-  lainnya. Sertifikat resmi Kementerian Ketenagakerjaan RI.
+description: Jasa riksa uji serta pemeriksaan K3 pesawat angkat profesional termasuk
+  crane, hoist, gondola, manlift, scissor lift, serta alat pengangkat vertikal lainnya.
+  Sertifikat resmi Kementerian Ketenagakerjaan RI.
 permalink: "/layanan/riksa-uji-pesawat-angkat-angkut/pesawat-angkat/"
 category: Riksa Uji Pesawat Angkat Angkut
 sub_category: Pesawat Angkat
@@ -21,15 +21,16 @@ keywords: riksa uji pesawat angkat, inspeksi crane, inspeksi hoist, inspeksi gon
 intro:
   h1: Pesawat Angkat - Riksa Uji Peralatan Pengangkat Beban Vertikal
   para_1: Pesawat angkat adalah alat yang dimanfaatkan dalam rangka mengangkat serta
-    menurunkan beban secara cara cara cara vertikal. Kategori ini mencakup bermacam-macam
+    menurunkan beban dengan cara cara cara cara vertikal. Kategori ini mencakup bermacam-macam
     jenis crane, hoist, gondola, manlift, scissor lift, serta alat pengangkat lainnya
-    yang wajib menjalani riksa pengujian berkala sesuai Peraturan Menteri Ketenagakerjaan
+    yang wajib menjalani riksa pengujian berkala berdasarkan Peraturan Menteri Ketenagakerjaan
     Nomor 8 Tahun 2020.
   para_2: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan dan Kesehatan
     Kerja) resmi daripada Kementerian Ketenagakerjaan RI menyediakan layanan riksa
-    uji pesawat angkat yang komprehensif. Tim inspector bersertifikat kami siap menjalankan
+    uji pesawat angkat yang komprehensif. Tim inspector bersertifikat kami siap melakukan
     pemeriksaan on-site kepada semua Indonesia dengan cara cara cara cara perkakas
-    testing terkalibrasi dalam rangka menjamin keselamatan operasional perkakas Anda.
+    testing terkalibrasi dalam rangka memverifikasi keselamatan operasional perkakas
+    Anda.
 layanan_pesawat_angkat:
   h2: Layanan Riksa Uji Pesawat Angkat
   para: Kami melayani riksa uji untuk berbagai jenis pesawat angkat sesuai kebutuhan
@@ -106,18 +107,18 @@ mengapa_penting:
   para: Pesawat angkat menangani beban berat kepada ketinggian hingga memiliki risiko
     kecelakaan yang sangat tinggi. Kegagalan peralatan dapat menyebabkan beban jatuh,
     struktur runtuh, maupun operator terjatuh. Riksa uji berkala menjamin segenap
-    bagian kritis seperti wire rope, brake system, limit switch, serta struktur penahan
+    bagian kritis seperti wire rope, brake system, limit switch, dan struktur penahan
     beban beroperasi optimal. Inspeksi ini bukan hanya kewajiban legal sesuai Permenaker
-    No. 8 Tahun 2020, akan akan akan akan tetapi investasi keselamatan yang melindungi
-    nyawa pekerja serta aset perusahaan.
+    No. 8 Tahun 2020, akan akan akan akan akan tetapi investasi keselamatan yang melindungi
+    nyawa pekerja dan aset perusahaan.
 proses:
   h2: Proses Riksa Uji Pesawat Angkat
   para: Tim inspector kami datang ke lokasi Anda dengan cara cara cara cara cara perkakas
-    testing portable yang terkalibrasi. Proses pengecekan termasuk pengecekan dokumen,
-    pengecekan visual struktur dan bagian, tes fungsi operasional, dan load test berdasarkan
-    kapasitas. Masing-masing pengecekan didokumentasikan dalam laporan komprehensif
-    dan dilengkapi sertifikat kelayakan operasional yang berlaku 1 tahun.
-lastmod: '2026-12-09T15:45:56+0000'
+    testing portable yang terkalibrasi. Proses pemeriksaan termasuk pemeriksaan dokumen,
+    pemeriksaan visual struktur dan elemen, tes fungsi operasional, dan load test
+    berdasarkan kapasitas. Masing-masing pemeriksaan didokumentasikan dalam laporan
+    komprehensif dan dilengkapi sertifikat kelayakan operasional yang berlaku 1 tahun.
+lastmod: '2026-12-24T09:40:35+0000'
 ---
 <!-- ========================================================================== -->
 <!-- CONTENT AREA - Block-Based -->

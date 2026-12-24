@@ -1,9 +1,9 @@
 ---
 layout: page/page--service-subcategory
 title: Pompa dan Kompresor
-description: Jasa riksa uji serta inspeksi K3 pompa serta kompresor profesional meliputi
-  kompresor udara, pompa sentrifugal, pompa submersible, serta industrial blower.
-  Sertifikat resmi Kementerian Ketenagakerjaan RI.
+description: Jasa riksa uji dan inspeksi K3 pompa dan kompresor profesional termasuk
+  kompresor udara, pompa sentrifugal, pompa submersible, dan industrial blower. Sertifikat
+  resmi Kementerian Ketenagakerjaan RI.
 permalink: "/layanan/riksa-uji-pesawat-tenaga-dan-produksi/pompa-kompresor/"
 category: Riksa Uji Pesawat Tenaga Dan Produksi
 sub_category: Pompa dan Kompresor
@@ -21,15 +21,15 @@ keywords: riksa uji pompa, riksa uji kompresor, inspeksi kompresor udara, inspek
 intro:
   h1: Pompa dan Kompresor - Riksa Uji Peralatan Fluida Industri
   para_1: Pompa serta kompresor adalah peralatan yang dipakai dalam rangka memindahkan
-    serta memampatkan fluida (cairan serta gas) dalam tahapan industri. Kategori ini
-    mencakup kompresor udara serta gas, pompa sentrifugal serta submersible, serta
-    industrial blower yang wajib menjalani riksa uji berkala sesuai Peraturan Menteri
-    Ketenagakerjaan Nomor 38 Tahun 2016.
-  para_2: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan dan Kesehatan
+    serta memampatkan fluida (cairan serta gas) dalam prosedur industri. Kategori
+    ini mencakup kompresor udara serta gas, pompa sentrifugal serta submersible, serta
+    industrial blower yang wajib menjalani riksa uji berkala berdasarkan Peraturan
+    Menteri Ketenagakerjaan Nomor 38 Tahun 2016.
+  para_2: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan serta Kesehatan
     Kerja) resmi daripada Kementerian Ketenagakerjaan RI menyediakan layanan riksa
-    uji pompa dan kompresor yang komprehensif. Tim inspector bersertifikat kami siap
-    melaksanakan inspeksi on-site pada semua Indonesia secara cara cara cara alat
-    testing terkalibrasi dalam rangka menjamin keselamatan operasional alat Anda.
+    uji pompa serta kompresor yang komprehensif. Tim inspector bersertifikat kami
+    siap melaksanakan inspeksi on-site pada segenap Indonesia secara cara cara cara
+    alat testing terkalibrasi dalam rangka menjamin keselamatan operasional alat Anda.
 layanan_pompa_kompresor:
   h2: Layanan Riksa Uji Pompa dan Kompresor
   para: Kami melayani riksa uji untuk berbagai jenis pompa dan kompresor sesuai kebutuhan
@@ -54,22 +54,22 @@ layanan_pompa_kompresor:
     icon: bi-fan
 mengapa_penting:
   h2: Mengapa Riksa Uji Pompa dan Kompresor Penting?
-  para: Pompa dan kompresor berfungsi terus-menerus dengan cara cara tekanan dan kecepatan
-    tinggi yang memiliki risiko kegagalan mekanis. Kebocoran, getaran berlebih, atau
-    overheating dapat menyebabkan kerusakan peralatan dan kecelakaan kerja. Riksa
-    uji berkala memastikan seluruh bagian kritis seperti bearing, seal, impeller,
-    dan safety valve berfungsi optimal. Inspeksi ini bukan hanya kewajiban legal sesuai
-    Permenaker No. 38 Tahun 2016, akan akan akan tetapi investasi keselamatan yang
-    melindungi nyawa pekerja dan aset perusahaan.
+  para: Pompa serta kompresor berfungsi terus-menerus dengan cara cara tekanan serta
+    kecepatan tinggi yang memiliki risiko kegagalan mekanis. Kebocoran, getaran berlebih,
+    atau overheating dapat menyebabkan kerusakan peralatan serta kecelakaan kerja.
+    Riksa uji berkala memastikan seluruh elemen kritis seperti bearing, seal, impeller,
+    serta safety valve berfungsi optimal. Inspeksi ini bukan hanya kewajiban legal
+    sesuai Permenaker No. 38 Tahun 2016, akan akan akan tetapi investasi keselamatan
+    yang melindungi nyawa pekerja serta aset perusahaan.
 proses:
   h2: Proses Riksa Uji Pompa dan Kompresor
-  para: Tim inspector kami datang ke lokasi Anda dengan cara cara cara cara cara cara
+  para: Tim inspector kami datang ke lokasi Anda secara cara cara cara cara cara cara
     cara peralatan testing seperti vibration analyzer, pressure gauge, flow meter,
-    serta thermal camera. Tahapan pemeriksaan meliputi pemeriksaan dokumen, pemeriksaan
-    visual, pengujian fungsi operasional, serta pengukuran parameter kinerja. Masing-masing
-    pemeriksaan didokumentasikan dalam laporan komprehensif serta dilengkapi sertifikat
+    serta thermal camera. Tahapan inspeksi meliputi inspeksi dokumen, inspeksi visual,
+    pengujian fungsi operasional, serta pengukuran parameter kinerja. Masing-masing
+    inspeksi didokumentasikan dalam laporan komprehensif serta dilengkapi sertifikat
     kelayakan operasional yang berlaku 1 tahun.
-lastmod: '2026-12-12T17:33:02+0000'
+lastmod: '2026-12-24T09:40:35+0000'
 ---
 <!-- ========================================================================== -->
 <!-- CONTENT AREA - Block-Based -->

@@ -1,12 +1,12 @@
 ---
 layout: node/node--service
 title: Riksa Uji Chain Block
-description: Riksa uji chain block adalah pemeriksaan dan pengujian keselamatan chain
-  hoist oleh PJK3 resmi Kemenaker dalam rangka mendapatkan SIA/SILO/Suket K3 dari
-  Disnaker. Layanan pemeriksaan K3 segenap Indonesia.
-para_1: Riksa uji chain block adalah pengecekan dan tes kepada pesawat angkat jenis
-  chain block sesuai secara cara cara cara cara cara cara Permenaker No. 8 Tahun 2020
-  perihal Keselamatan dan Kesehatan Kerja Pesawat Angkat dan Pesawat Angkut.
+description: Riksa uji chain block adalah pemeriksaan serta pengujian keselamatan
+  chain hoist oleh PJK3 resmi Kemenaker dalam rangka mendapatkan SIA/SILO/Suket K3
+  dari Disnaker. Layanan pemeriksaan K3 seluruh Indonesia.
+para_1: Riksa uji chain block adalah pemeriksaan dan tes kepada pesawat angkat jenis
+  chain block sesuai dengan cara cara cara cara cara cara cara Permenaker No. 8 Tahun
+  2020 perihal Keselamatan dan Kesehatan Kerja Pesawat Angkat dan Pesawat Angkut.
 permalink: "/layanan/riksa-uji-pesawat-angkat-angkut/pesawat-angkat/riksa-uji-chain-block/"
 category: Riksa Uji Pesawat Angkat Angkut
 sub_category: Pesawat Angkat
@@ -42,33 +42,33 @@ keywords: riksa uji chain block, jasa riksa uji chain block, inspeksi chain bloc
 rating_id: riksa-uji-chain-block
 custom_schema:
 - schema/schema--service-reviews.html
-lastmod: '2026-12-16T13:51:09+0000'
+lastmod: '2026-12-24T09:40:35+0000'
 intro:
   name: Layanan Riksa Uji Chain Block Profesional
   para: PT. Cipta Mas Jaya menyediakan layanan riksa uji chain block dengan cara cara
-    cara cara inspector bersertifikat serta berpengalaman. Kami memastikan chain block
-    Anda memenuhi kriteria keselamatan dalam rangka operasional yang aman kepada workshop,
-    gudang, serta fasilitas industri.
+    cara cara inspector bersertifikat serta berpengalaman. Kami menjamin chain block
+    Anda mencukupi kriteria keselamatan dalam rangka operasional yang aman kepada
+    workshop, gudang, serta fasilitas industri.
   subsections:
   - h3: Dasar Hukum dan Standar Keselamatan
-    para: Riksa uji chain block wajib dijalankan berdasarkan regulasi keselamatan
-      kerja yang berlaku kepada Indonesia dalam rangka melindungi pekerja daripada
-      risiko kecelakaan kerja.
+    para: Riksa uji chain block wajib dilakukan berdasarkan regulasi keselamatan kerja
+      yang berlaku kepada Indonesia dalam rangka melindungi pekerja daripada risiko
+      kecelakaan kerja.
     subsections:
     - h4: Permenaker No. 8 Tahun 2020
       para: Peraturan Menteri Ketenagakerjaan mengenai Keselamatan dan Kesehatan Kerja
         Pesawat Angkat dan Pesawat Angkut mewajibkan pengujian berkala dalam rangka
-        seluruh jenis chain block yang dioperasikan pada tempat kerja.
+        seluruh jenis chain block yang dioperasikan terhadap tempat kerja.
     - h4: Standar ASME B30.16 dan SNI
-      para: Pengujian dijalankan mengacu kepada standar internasional ASME B30.16
+      para: Pengujian dijalankan mengacu kepada kriteria internasional ASME B30.16
         dalam rangka Overhead Hoists (Underhung) dan Kriteria Nasional Indonesia (SNI)
         dalam rangka memastikan keselamatan optimal.
   - h3: Tim Inspector Bersertifikat
     para: Tim inspector kami mempunyai sertifikat kompetensi daripada BNSP serta telah
-      berpengalaman dalam bidang pengecekan pesawat angkat termasuk bermacam-macam
+      berpengalaman dalam bidang pengecekan pesawat angkat mencakup bermacam-macam
       jenis chain block dalam rangka industri manufaktur, pergudangan, serta bengkel.
   - h3: Cakupan Layanan Nasional
-    para: Kami melayani riksa uji chain block pada semua Indonesia. Tim kami siap
+    para: Kami melayani riksa uji chain block pada segenap Indonesia. Tim kami siap
       datang ke lokasi Anda dalam rangka melakukan inspeksi on-site dengan cara cara
       cara waktu yang fleksibel berdasarkan jadwal operasional.
 jenis_alat:
@@ -104,31 +104,31 @@ jenis_alat:
     kami untuk konsultasi lebih lanjut.
 komponen_inspeksi:
   name: Komponen Chain Block yang Diperiksa
-  description: Pengecekan menyeluruh terhadap segenap elemen keselamatan chain block
-    secara cara cara cara cara cara cara fokus terhadap situasi rantai
+  description: Pengecekan menyeluruh terhadap segenap komponen keselamatan chain block
+    secara cara cara cara cara cara cara fokus terhadap kondisi rantai
   items:
   - name: Load Chain (Rantai Beban)
     description: Pemeriksaan elongation (perpanjangan), keausan link, deformasi, korosi,
-      serta pelumasan rantai beban utama.
+      dan pelumasan rantai beban utama.
     icon: bi-link-45deg
   - name: Hook dan Safety Latch
-    description: Inspeksi kondisi hook atas dan bawah, pengukuran bukaan hook, keausan,
+    description: Pengecekan kondisi hook atas dan bawah, pengukuran bukaan hook, keausan,
       dan fungsi safety latch pengaman.
     icon: bi-exclude
   - name: Chain Guide dan Sprocket
-    description: Pengecekan chain guide, sprocket (gear rantai), keausan gigi, dan
+    description: Pemeriksaan chain guide, sprocket (gear rantai), keausan gigi, dan
       keselarasan rantai terhadap mekanisme penggerak.
     icon: bi-gear
   - name: Motor dan Brake System
     description: Pengujian motor penggerak (dalam rangka electric), sistem rem elektromagnetik,
-      dan fungsi pengereman saat beban.
+      serta fungsi pengereman saat beban.
     icon: bi-gear-fill
   - name: Pendant Control dan Limit Switch
     description: Pemeriksaan fungsi tombol kontrol pendant, kabel kontrol, batas switch
-      atas-bawah, dan emergency stop.
+      atas-bawah, serta emergency stop.
     icon: bi-toggles
   - name: Chain Container/Bag
-    description: Inspeksi situasi chain container atau chain bag dalam rangka penyimpanan
+    description: Inspeksi kondisi chain container atau chain bag dalam rangka penyimpanan
       rantai saat posisi hook kepada atas.
     icon: bi-bag
 proses_inspeksi:

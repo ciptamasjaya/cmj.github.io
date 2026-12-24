@@ -1,8 +1,8 @@
 ---
 layout: page/page--service-subcategory
 title: Tanur
-description: Jasa riksa uji serta pemeriksaan K3 tanur profesional termasuk furnace,
-  oven industri, industrial chiller, serta cooling tower. Sertifikat resmi Kementerian
+description: Jasa riksa uji dan pemeriksaan K3 tanur profesional mencakup furnace,
+  oven industri, industrial chiller, dan cooling tower. Sertifikat resmi Kementerian
   Ketenagakerjaan RI.
 permalink: "/layanan/riksa-uji-pesawat-tenaga-dan-produksi/tanur/"
 category: Riksa Uji Pesawat Tenaga Dan Produksi
@@ -20,15 +20,16 @@ keywords: riksa uji tanur, inspeksi furnace, inspeksi oven industri, inspeksi ch
   inspeksi cooling tower, PJK3, sertifikasi K3
 intro:
   h1: Tanur - Riksa Uji Peralatan Termal Industri
-  para_1: Tanur adalah perkakas yang dimanfaatkan dalam rangka tahapan pemanasan maupun
-    pendinginan dalam industri manufaktur dan pengolahan. Kategori ini meliputi furnace,
-    oven industri, industrial chiller, dan cooling tower yang wajib menjalani riksa
-    uji berkala berdasarkan Peraturan Menteri Ketenagakerjaan Nomor 38 Tahun 2016.
+  para_1: Tanur adalah peralatan yang dimanfaatkan dalam rangka tahapan pemanasan
+    maupun pendinginan dalam industri manufaktur serta pengolahan. Kategori ini meliputi
+    furnace, oven industri, industrial chiller, serta cooling tower yang wajib menjalani
+    riksa uji berkala berdasarkan Peraturan Menteri Ketenagakerjaan Nomor 38 Tahun
+    2016.
   para_2: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan serta Kesehatan
     Kerja) resmi daripada Kementerian Ketenagakerjaan RI menyediakan layanan riksa
     pengujian tanur yang komprehensif. Tim inspector bersertifikat kami siap melaksanakan
-    pengecekan on-site kepada semua Indonesia secara cara cara alat testing terkalibrasi
-    dalam rangka menjamin keselamatan operasional alat Anda.
+    pengecekan on-site pada semua Indonesia secara cara cara perkakas testing terkalibrasi
+    dalam rangka menjamin keselamatan operasional perkakas Anda.
 layanan_tanur:
   h2: Layanan Riksa Uji Tanur
   para: Kami melayani riksa uji untuk berbagai jenis peralatan termal sesuai kebutuhan
@@ -47,23 +48,23 @@ layanan_tanur:
     icon: bi-snow
 mengapa_penting:
   h2: Mengapa Riksa Uji Tanur Penting?
-  para: Tanur serta peralatan termal bekerja terhadap suhu ekstrem (sungguh panas
-    maupun sungguh dingin) yang mempunyai risiko kebakaran, ledakan, serta cedera
-    akibat paparan suhu. Kegagalan sistem kontrol maupun kebocoran refrigerant dapat
-    menyebabkan kecelakaan fatal. Riksa uji berkala menjamin semua bagian kritis seperti
-    burner, sistem kontrol temperatur, safety valve, serta sensor bekerja optimal.
-    Pengecekan ini bukan hanya kewajiban legal sesuai Permenaker No. 38 Tahun 2016,
-    akan akan akan akan akan akan akan akan akan tetapi investasi keselamatan yang
-    melindungi nyawa pekerja serta aset perusahaan.
+  para: Tanur serta peralatan termal bekerja terhadap suhu ekstrem (sangat panas atau
+    sangat dingin) yang mempunyai risiko kebakaran, ledakan, serta cedera akibat paparan
+    suhu. Kegagalan sistem kontrol atau kebocoran refrigerant dapat menyebabkan kecelakaan
+    fatal. Riksa uji berkala menjamin semua bagian kritis seperti burner, sistem kontrol
+    temperatur, safety valve, serta sensor bekerja optimal. Pengecekan ini bukan hanya
+    kewajiban legal sesuai Permenaker No. 38 Tahun 2016, akan akan akan akan akan
+    akan akan akan akan tetapi investasi keselamatan yang melindungi nyawa pekerja
+    serta aset perusahaan.
 proses:
   h2: Proses Riksa Uji Tanur
-  para: Tim inspector kami datang ke lokasi Anda secara cara cara cara alat testing
+  para: Tim inspector kami datang ke lokasi Anda dengan cara cara cara cara alat testing
     seperti thermal imaging camera, thermocouple, combustion analyzer, dan refrigerant
-    leak detector. Proses inspeksi termasuk inspeksi dokumen, inspeksi visual, pengujian
-    fungsi operasional, dan pengukuran parameter temperatur. Masing-masing inspeksi
-    didokumentasikan dalam laporan komprehensif dan dilengkapi sertifikat kelayakan
-    operasional yang berlaku 1 tahun.
-lastmod: '2026-12-20T08:54:04+0000'
+    leak detector. Proses pengecekan termasuk pengecekan dokumen, pengecekan visual,
+    pengujian fungsi operasional, dan pengukuran parameter temperatur. Masing-masing
+    pengecekan didokumentasikan dalam laporan komprehensif dan dilengkapi sertifikat
+    kelayakan operasional yang berlaku 1 tahun.
+lastmod: '2026-12-24T09:40:35+0000'
 ---
 <!-- ========================================================================== -->
 <!-- CONTENT AREA - Block-Based -->

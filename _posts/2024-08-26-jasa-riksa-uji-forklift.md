@@ -6,7 +6,7 @@ description: Riksa uji forklift adalah prosedur pengecekan serta pengujian kepad
   kondisi teknis serta operasional forklift mencakup pengecekan elemen mekanis, sistem
   hidraulik, rem, ban, serta sistem pengangkutan beban, Tujuannya adalah dalam rangka
   mengidentifikasi potensi kerusakan atau masalah yang dapat menyebabkan kecelakaan
-  kerja, menjamin bahwa peralatan tersebut berfungsi secara cara baik serta aman digunakan
+  kerja, menjamin bahwa peralatan tersebut bekerja secara cara baik serta aman dipakai
   serta menjamin forklift mencukupi kriteria keselamatan yang berlaku.
 keywords: riksa uji forklift, jasa riksa uji forklift, inspeksi forklift, pesawat
   angkat angkut, PJK3, sertifikasi K3, uji beban forklift, inspeksi K3
@@ -100,8 +100,9 @@ section_hero:
   theme: orange
   area: Seluruh Indonesia
   description: PT. Cipta Mas Jaya adalah PJK3 resmi berlisensi Kemenaker yang melayani
-    pemeriksaan dan tes forklift secara cara cara cara cara cara cara cara standar
-    profesional. Dapatkan sertifikat kelayakan operasi dalam rangka forklift Anda.
+    pemeriksaan serta tes forklift dengan cara cara cara cara cara cara cara cara
+    standar profesional. Dapatkan sertifikat kelayakan operasi dalam rangka forklift
+    Anda.
   label_wilayah: 'Melayani Wilayah:'
   wilayah_layanan:
   - Jabodetabek
@@ -834,7 +835,7 @@ section_conclusion:
   intro: "<a href='https://maps.app.goo.gl/KwFSALZKY9WMrK5C6'>Riksa pengujian forklift</a>
     merupakan langkah penting dalam rangka menjamin keselamatan serta efisiensi operasional
     dalam penggunaan perkakas berat ini. Proses riksa pengujian yang sistematis serta
-    rutin, mulai daripada persiapan hingga dokumentasi temuan, sangat penting dalam
+    rutin, mulai daripada persiapan hingga dokumentasi outcome, amat penting dalam
     rangka mengidentifikasi potensi masalah sebelum menjadi kecelakaan. Dengan cara
     cara cara cara melaksanakan riksa pengujian secara cara berkala, perusahaan dapat:"
   highlights:
@@ -855,5 +856,5 @@ section_conclusion:
     label: Hubungi Kami
     icon: bi-telephone
 related_service: "/layanan/riksa-uji-pesawat-angkat-angkut/pesawat-angkut/riksa-uji-forklift/"
-lastmod: '2026-12-13T16:52:58+0000'
+lastmod: '2026-12-24T09:40:35+0000'
 ---
