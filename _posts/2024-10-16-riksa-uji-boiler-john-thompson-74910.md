@@ -275,22 +275,22 @@ section_operational:
   - Mengevaluasi respons boiler dalam skenario beban kerja maksimum
   items:
   - parameter: Tekanan Operasional
-    result: 10.4 Bar
+    result: 10.2 Bar
     standard: 10.5 Bar (±5%)
     status: lulus
     notes: Dalam batas toleransi
   - parameter: Suhu Operasional
-    result: 377°C
+    result: 379°C
     standard: 370-380°C
     status: lulus
     notes: ''
   - parameter: Aliran Uap
-    result: 19.4 Ton/jam
+    result: 19.5 Ton/jam
     standard: Min. 18 Ton/jam
     status: lulus
     notes: 97.5% dari kapasitas
   - parameter: Efisiensi Pembakaran
-    result: 94%
+    result: 96%
     standard: Min. 85%
     status: lulus
     notes: Efisiensi baik
@@ -318,7 +318,7 @@ section_technical:
   - Pengukuran efisiensi pembakaran bahan bakar
   items:
   - component: Ketebalan Dinding Boiler
-    result: 10.2 mm
+    result: 9.9 mm
     standard: Min. 9.0 mm
     status: lulus
     notes: Kondisi baik
@@ -338,7 +338,7 @@ section_technical:
     status: lulus
     notes: Terkalibrasi
   - component: Efisiensi Pembakaran
-    result: 90%
+    result: 92%
     standard: Min. 85%
     status: lulus
     notes: ''
@@ -358,37 +358,37 @@ section_ndt:
   items:
   - component: Dinding Ruang Pembakaran
     location: Bagian bawah
-    result: '11.1'
+    result: '11.0'
     standard: '9.0'
     status: lulus
   - component: Dinding Ruang Pembakaran
     location: Bagian tengah
-    result: '10.6'
+    result: '10.9'
     standard: '9.0'
     status: lulus
   - component: Dinding Ruang Pembakaran
     location: Bagian atas
-    result: '10.2'
+    result: '9.9'
     standard: '9.0'
     status: lulus
   - component: Pipa Uap Utama
     location: Inlet
-    result: '7.5'
+    result: '7.8'
     standard: '7.0'
     status: lulus
   - component: Pipa Uap Utama
     location: Outlet
-    result: '8.9'
+    result: '8.7'
     standard: '7.0'
     status: lulus
   - component: Penukar Panas
     location: Tube bundle
-    result: '3.5'
+    result: '3.7'
     standard: '4.0'
     status: lulus
   - component: Tangki Air
     location: Dinding samping
-    result: '11.6'
+    result: '11.3'
     standard: '9.0'
     status: lulus
   summary: Semua temuan pengukuran ketebalan berada terhadap atas standar minimum.
@@ -399,8 +399,8 @@ section_hydrotest:
     dan kekuatan bejana tekan dengan cara cara cara cara cara cara cara cara memberikan
     tekanan pengujian yang lebih tinggi dari tekanan kerja normal.
   working_pressure: 10.5 Bar
-  test_pressure: 17.2 Bar (1.5x)
-  duration: 25 Menit
+  test_pressure: 17.0 Bar (1.5x)
+  duration: 27 Menit
   method: Pengujian hidrostatik dilakukan dengan cara cara cara cara mengisi boiler
     dengan cara cara cara cara air sampai penuh, kemudian memberikan tekanan dengan
     cara cara cara cara bertahap sampai mencapai tekanan pengujian 1.5 kali tekanan
@@ -761,5 +761,5 @@ section_conclusion:
     bukan data hasil pengukuran sebenarnya.
   - Untuk informasi lebih lanjut mengenai layanan riksa uji boiler dan peralatan industri
     lainnya, silakan <a href="/contact/">hubungi kami</a>.
-lastmod: '2026-12-22T09:42:57+0000'
+lastmod: '2026-12-25T09:42:27+0000'
 ---

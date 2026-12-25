@@ -376,7 +376,7 @@ section_hydrotest:
     maupun kebocoran kepada sistem hidrolik.
   working_pressure: "-"
   test_pressure: "-"
-  duration: 12 Menit
+  duration: 13 Menit
   method: Pengujian dilakukan dengan cara cara cara cara cara cara cara mengangkat
     beban uji 574 kg terhadap ketinggian maksimal, kemudian menahan posisi selama
     10 menit sambil memantau stabilitas tinggi angkat serta keadaan sistem hidrolik.
@@ -640,5 +640,5 @@ section_conclusion:
     di bidangnya, perusahaan ini dikenal memiliki tenaga ahli yang kompeten dan bersertifikasi.
   - Untuk informasi lebih lanjut mengenai layanan riksa uji forklift dan peralatan
     industri lainnya, silakan <a href="/contact/">hubungi kami</a>.
-lastmod: '2026-12-24T09:40:35+0000'
+lastmod: '2026-12-25T09:42:27+0000'
 ---
