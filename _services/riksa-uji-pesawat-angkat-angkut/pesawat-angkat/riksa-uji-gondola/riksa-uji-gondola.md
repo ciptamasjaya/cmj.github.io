@@ -2,10 +2,10 @@
 layout: node/node--service
 title: Riksa Uji Gondola
 description: Riksa uji gondola adalah pemeriksaan dan pengujian keselamatan suspended
-  platform oleh PJK3 resmi Kemenaker dalam rangka mendapatkan SIA/SILO/Suket K3 daripada
-  Disnaker. Layanan pemeriksaan K3 seluruh Indonesia.
-para_1: Riksa uji gondola adalah pemeriksaan dan pengujian pada pesawat angkat jenis
-  gondola maupun suspended platform berdasarkan dengan cara cara cara cara Permenaker
+  platform oleh PJK3 resmi Kemenaker dalam rangka mendapatkan SIA/SILO/Suket K3 dari
+  Disnaker. Layanan pemeriksaan K3 semua Indonesia.
+para_1: Riksa uji gondola adalah inspeksi dan pengujian pada pesawat angkat jenis
+  gondola atau suspended platform berdasarkan dengan cara cara cara cara Permenaker
   No. 8 Tahun 2020 tentang Keselamatan dan Kesehatan Kerja Pesawat Angkat dan Pesawat
   Angkut.
 permalink: "/layanan/riksa-uji-pesawat-angkat-angkut/pesawat-angkat/riksa-uji-gondola/"
@@ -43,34 +43,33 @@ keywords: riksa uji gondola, jasa riksa uji gondola, inspeksi gondola, inspeksi 
 rating_id: riksa-uji-gondola
 custom_schema:
 - schema/schema--service-reviews.html
-lastmod: '2026-12-13T16:52:59+0000'
+lastmod: '2026-12-26T09:16:14+0000'
 intro:
   name: Layanan Riksa Uji Gondola Profesional
   para: PT. Cipta Mas Jaya menyediakan layanan riksa uji gondola dengan cara cara
     cara cara inspector bersertifikat dan berpengalaman. Kami menjamin suspended platform
-    atau Building Maintenance Unit (BMU) Anda mencukupi kriteria keselamatan yang
-    ditetapkan oleh Kementerian Ketenagakerjaan RI dalam rangka pekerjaan terhadap
-    ketinggian.
+    atau Building Maintenance Unit (BMU) Anda memenuhi kriteria keselamatan yang ditetapkan
+    oleh Kementerian Ketenagakerjaan RI dalam rangka pekerjaan kepada ketinggian.
   subsections:
   - h3: Dasar Hukum dan Standar Keselamatan
-    para: Riksa uji gondola wajib dilaksanakan berdasarkan regulasi keselamatan kerja
+    para: Riksa uji gondola wajib dijalankan berdasarkan regulasi keselamatan kerja
       yang berlaku terhadap Indonesia.
     subsections:
     - h4: Permenaker No. 8 Tahun 2020
       para: Peraturan Menteri Ketenagakerjaan perihal Keselamatan dan Kesehatan Kerja
         Pesawat Angkat dan Pesawat Angkut mewajibkan pengujian berkala dalam rangka
-        semua jenis suspended platform meliputi gondola.
+        segenap jenis suspended platform meliputi gondola.
     - h4: Standar EN 1808 dan SNI
       para: Pengujian dijalankan mengacu terhadap acuan EN 1808 dalam rangka Suspended
-        Access Equipment dan Standar Nasional Indonesia (SNI) yang berlaku dalam rangka
-        gondola dan BMU.
+        Access Equipment serta Standar Nasional Indonesia (SNI) yang berlaku dalam
+        rangka gondola serta BMU.
   - h3: Tim Inspector Bersertifikat
-    para: Tim inspector kami mempunyai sertifikat kompetensi dari BNSP serta telah
+    para: Tim inspector kami memiliki sertifikat kompetensi dari BNSP serta telah
       berpengalaman dalam bidang pengecekan suspended platform. Masing-masing inspector
       memahami karakteristik khusus gondola dari bermacam-macam merek serta konfigurasi
       davit arm.
   - h3: Cakupan Layanan Nasional
-    para: Kami melayani riksa uji gondola kepada semua Indonesia, daripada Sabang
+    para: Kami melayani riksa uji gondola kepada segenap Indonesia, daripada Sabang
       sampai Merauke. Tim kami siap datang ke gedung perkantoran, apartemen, hotel,
       rumah sakit, serta bangunan tinggi lainnya.
 jenis_alat:
@@ -106,30 +105,30 @@ jenis_alat:
     kami untuk konsultasi lebih lanjut.
 komponen_inspeksi:
   name: Komponen Gondola yang Diperiksa
-  description: Inspeksi menyeluruh kepada segenap komponen keselamatan gondola
+  description: Inspeksi menyeluruh pada segenap bagian keselamatan gondola
   items:
   - name: Wire Rope dan Fitting
-    description: Inspeksi keadaan wire rope, diameter, keausan, broken wire, dan seluruh
-      fitting penghubung.
+    description: Inspeksi keadaan wire rope, diameter, keausan, broken wire, serta
+      seluruh fitting penghubung.
     icon: bi-link
   - name: Davit Arm dan Struktur
-    description: Inspeksi struktur davit arm, telescopic mechanism, base mounting,
+    description: Pengecekan struktur davit arm, telescopic mechanism, base mounting,
       serta sistem anchoring.
     icon: bi-arrows-vertical
   - name: Hoist dan Motor
-    description: Pengecekan hoist unit, motor penggerak, gearbox, drum, serta sistem
+    description: Pemeriksaan hoist unit, motor penggerak, gearbox, drum, serta sistem
       pengereman.
     icon: bi-gear-wide-connected
   - name: Safety Device
     description: Pengujian secondary brake, overspeed governor, overload limiter,
-      serta tilt switch.
+      dan tilt switch.
     icon: bi-shield-check
   - name: Sistem Kontrol
-    description: Pemeriksaan pendant control, panel kontrol, emergency stop, ambang
+    description: Pemeriksaan pendant control, panel kontrol, emergency stop, batas
       switch, serta sistem kelistrikan.
     icon: bi-cpu
   - name: Platform dan Railing
-    description: Inspeksi kondisi platform, floor panel, railing, toe board, dan sistem
+    description: Inspeksi keadaan platform, floor panel, railing, toe board, dan sistem
       penguncian.
     icon: bi-grid
 proses_inspeksi:

@@ -3,7 +3,7 @@ layout: node/node--riksa-uji
 title: Riksa Uji Boiler
 rating_id: riksa-uji-boiler
 description: Riksa pengujian boiler adalah pengecekan dan pengujian keselamatan ketel
-  uap dalam rangka memverifikasi operasional aman berdasarkan acuan K3 dan Permenaker.
+  uap dalam rangka memverifikasi operasional aman sesuai standar K3 dan Permenaker.
 keywords: riksa uji boiler, jasa riksa uji boiler, inspeksi boiler, ketel uap, hydrotest
   boiler, PJK3, sertifikasi K3, pesawat uap, bejana tekan, safety valve
 content_intro:
@@ -67,8 +67,8 @@ section_hero:
   theme: red
   area: Seluruh Indonesia
   description: PT. Cipta Mas Jaya adalah PJK3 resmi berlisensi Kemenaker yang melayani
-    pemeriksaan serta tes boiler/ketel uap secara cara cara cara cara cara cara cara
-    acuan profesional. Dapatkan sertifikat kelayakan operasi dalam rangka boiler Anda.
+    inspeksi dan tes boiler/ketel uap secara cara cara cara cara cara cara cara acuan
+    profesional. Dapatkan sertifikat kelayakan operasi dalam rangka boiler Anda.
   label_wilayah: 'Melayani Wilayah:'
   wilayah_layanan:
   - Jabodetabek
@@ -757,10 +757,10 @@ section_conclusion:
   title: Kesimpulan
   icon: bi-check2-square
   intro: <a href="https://maps.app.goo.gl/KwFSALZKY9WMrK5C6" target="_blank" rel="noopener">Riksa
-    uji boiler</a> adalah langkah penting dalam rangka memastikan keselamatan dan
+    uji boiler</a> adalah langkah krusial dalam rangka memastikan keselamatan dan
     efisiensi operasional dalam penggunaan peralatan ini. Tahapan riksa uji yang sistematis
-    dan rutin, mulai dari persiapan sampai dokumentasi hasil, amat penting dalam rangka
-    mengidentifikasi potensi masalah sebelum menjadi kecelakaan.
+    dan rutin, mulai dari persiapan sehingga dokumentasi hasil, amat krusial dalam
+    rangka mengidentifikasi potensi masalah sebelum menjadi kecelakaan.
   highlights:
   - key: Mencegah Kecelakaan Kerja
     value: Menjaga keselamatan pengguna dan menghindari cedera akibat kegagalan boiler
@@ -783,5 +783,5 @@ section_conclusion:
     label: Hubungi Kami
     icon: bi-telephone
 related_service: "/layanan/riksa-uji-pesawat-uap-bejana-tekan/pesawat-uap/riksa-uji-boiler/"
-lastmod: '2026-12-13T16:52:58+0000'
+lastmod: '2026-12-26T09:16:14+0000'
 ---

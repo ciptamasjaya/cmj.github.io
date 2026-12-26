@@ -1,13 +1,14 @@
 {
   "2024-08-26-jasa-riksa-uji-boiler.md": {
-    "date": "2026-12-13",
+    "date": "2026-12-26",
     "changes": 6,
     "words": [
+      "berdasarkan→sesuai",
+      "acuan→standar",
+      "sampai→sehingga",
+      "penting→krusial",
       "serta→dan",
-      "kriteria→acuan",
-      "Proses→Tahapan",
-      "memverifikasi→memastikan",
-      "dan→serta"
+      "pemeriksaan→inspeksi"
     ]
   },
   "2024-08-26-jasa-riksa-uji-forklift.md": {
@@ -101,19 +102,20 @@
     ]
   },
   "2025-05-20-pjk3-terdekat-08568258841.md": {
-    "date": "2026-12-22",
+    "date": "2026-12-26",
     "changes": 13,
     "words": [
-      "kepada→pada",
-      "semua→segenap",
-      "dengan→secara",
-      "dari→daripada",
+      "pada→terhadap",
+      "segenap→seluruh",
       "terhadap→kepada",
-      "proses→tahapan",
-      "pemeriksaan→inspeksi",
-      "secara→dengan cara",
       "dan→serta",
-      "serta→dan"
+      "kepada→pada",
+      "inspeksi→pengecekan",
+      "tahapan→prosedur",
+      "dengan→secara",
+      "serta→dan",
+      "Kepada→Pada",
+      "seluruh→semua"
     ]
   },
   "2025-05-22-pjk3-jakarta-selatan.md": {
@@ -260,20 +262,20 @@
     ]
   },
   "pesawat-uap.md": {
-    "date": "2026-12-18",
+    "date": "2026-12-26",
     "changes": 14,
     "words": [
-      "daripada→dari",
-      "dan→serta",
-      "sesuai→berdasarkan",
-      "menjalankan→melakukan",
-      "bagian→elemen",
-      "segenap→seluruh",
-      "Prosedur→Proses",
+      "pengecekan→pemeriksaan",
       "termasuk→mencakup",
-      "acuan→standar",
+      "prosedur→proses",
+      "serta→dan",
       "alat→perkakas",
-      "dengan→secara"
+      "dan→serta",
+      "seluruh→semua",
+      "mencakup→meliputi",
+      "standar→kriteria",
+      "Inspeksi→Pengecekan",
+      "secara→dengan cara"
     ]
   },
   "tangki-timbun.md": {
@@ -521,17 +523,17 @@
     ]
   },
   "riksa-uji-pesawat-tenaga-dan-produksi.md": {
-    "date": "2026-12-18",
+    "date": "2026-12-26",
     "changes": 8,
     "words": [
-      "seluruh→semua",
+      "meliputi→termasuk",
+      "standar→kriteria",
+      "dijalankan→dilakukan",
+      "pemeriksaan→inspeksi",
       "mencakup→meliputi",
-      "semua→segenap",
-      "Pengecekan→Pemeriksaan",
-      "pada→terhadap",
-      "secara→dengan cara",
-      "memverifikasi→memastikan",
-      "tetapi→akan tetapi"
+      "terhadap→kepada",
+      "memastikan→menjamin",
+      "berdasarkan→sesuai"
     ]
   },
   "mesin-perkakas.md": {
@@ -626,26 +628,26 @@
     ]
   },
   "riksa-uji-gondola.md": {
-    "date": "2026-12-13",
+    "date": "2026-12-26",
     "changes": 19,
     "words": [
-      "dari→daripada",
-      "segenap→seluruh",
-      "sesuai→berdasarkan",
-      "pengecekan→pemeriksaan",
+      "seluruh→semua",
+      "daripada→dari",
       "maupun→atau",
-      "memenuhi→mencukupi",
-      "Pemeriksaan→Inspeksi",
-      "semua→segenap",
-      "kondisi→keadaan",
+      "pemeriksaan→inspeksi",
+      "mencukupi→memenuhi",
+      "terhadap→kepada",
+      "komponen→bagian",
+      "kepada→pada",
       "dan→serta",
-      "limit→ambang",
+      "Inspeksi→Pengecekan",
+      "Pengecekan→Pemeriksaan",
       "serta→dan",
-      "pada→terhadap",
-      "tentang→perihal",
-      "kriteria→acuan",
-      "inspeksi→pengecekan",
-      "hingga→sampai"
+      "ambang→batas",
+      "kondisi→keadaan",
+      "dilaksanakan→dijalankan",
+      "semua→segenap",
+      "mempunyai→memiliki"
     ]
   },
   "riksa-uji-manlift.md": {
@@ -686,21 +688,23 @@
     ]
   },
   "riksa-uji-scissor-lift.md": {
-    "date": "2026-12-09",
+    "date": "2026-12-26",
     "changes": 19,
     "words": [
-      "seluruh→semua",
-      "daripada→dari",
-      "dengan→secara",
-      "pada→terhadap",
-      "mencukupi→memenuhi",
+      "semua→segenap",
+      "pemeriksaan→inspeksi",
+      "inspeksi→pengecekan",
       "serta→dan",
-      "Inspeksi→Pengecekan",
-      "segenap→seluruh",
+      "menjamin→memverifikasi",
+      "terhadap→kepada",
+      "bagian→elemen",
+      "kondisi→keadaan",
+      "dan→serta",
       "Pemeriksaan→Inspeksi",
-      "Pengecekan→Pemeriksaan",
-      "sesuai→berdasarkan",
-      "mengenai→tentang"
+      "mencakup→meliputi",
+      "Kriteria→Acuan",
+      "beragam→bermacam-macam",
+      "dari→daripada"
     ]
   }
 }
