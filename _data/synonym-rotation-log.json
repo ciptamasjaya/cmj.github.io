@@ -102,20 +102,20 @@
     ]
   },
   "2025-05-20-pjk3-terdekat-08568258841.md": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "changes": 13,
     "words": [
-      "pada→terhadap",
-      "segenap→seluruh",
       "terhadap→kepada",
-      "dan→serta",
-      "kepada→pada",
-      "inspeksi→pengecekan",
-      "tahapan→prosedur",
-      "dengan→secara",
+      "seluruh→semua",
       "serta→dan",
-      "Kepada→Pada",
-      "seluruh→semua"
+      "kepada→pada",
+      "pada→terhadap",
+      "pengecekan→pemeriksaan",
+      "prosedur→proses",
+      "segenap→seluruh",
+      "sampai→sehingga",
+      "Pada→Terhadap",
+      "dan→serta"
     ]
   },
   "2025-05-22-pjk3-jakarta-selatan.md": {
@@ -305,22 +305,25 @@
     ]
   },
   "riksa-uji-gantry-crane.md": {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "changes": 19,
     "words": [
-      "dari→daripada",
-      "pengecekan→pemeriksaan",
-      "mengenai→tentang",
-      "dengan→secara",
-      "memverifikasi→memastikan",
-      "secara→dengan cara",
-      "komponen→bagian",
-      "seluruh→semua",
       "serta→dan",
-      "menjamin→memverifikasi",
+      "pemeriksaan→inspeksi",
+      "secara→dengan cara",
+      "tentang→perihal",
+      "mencukupi→memenuhi",
+      "dengan→secara",
+      "bagian→elemen",
+      "kepada→pada",
+      "dan→serta",
+      "memverifikasi→memastikan",
       "Pemeriksaan→Inspeksi",
-      "dilakukan→dilaksanakan",
-      "terhadap→kepada"
+      "Inspeksi→Pengecekan",
+      "terhadap→kepada",
+      "mengenai→tentang",
+      "mencakup→meliputi",
+      "hingga→sampai"
     ]
   },
   "riksa-uji-overhead-crane.md": {
@@ -419,25 +422,23 @@
     ]
   },
   "riksa-uji-dongkrak-hidrolik.md": {
-    "date": "2026-12-18",
+    "date": "2026-12-27",
     "changes": 19,
     "words": [
-      "serta→dan",
-      "pengecekan→pemeriksaan",
-      "peralatan→alat",
-      "secara→dengan cara",
-      "kepada→pada",
-      "menjamin→memverifikasi",
-      "komponen→bagian",
-      "seluruh→semua",
-      "Pemeriksaan→Inspeksi",
-      "Inspeksi→Pengecekan",
-      "Pengecekan→Pemeriksaan",
-      "keadaan→situasi",
+      "pemeriksaan→inspeksi",
       "dan→serta",
-      "tentang→perihal",
-      "Kriteria→Acuan",
-      "beragam→bermacam-macam"
+      "kepada→pada",
+      "pengecekan→pemeriksaan",
+      "pada→terhadap",
+      "bagian→elemen",
+      "keadaan→situasi",
+      "Pengecekan→Pemeriksaan",
+      "kondisi→keadaan",
+      "situasi→kondisi",
+      "serta→dan",
+      "perihal→mengenai",
+      "memastikan→menjamin",
+      "dari→daripada"
     ]
   },
   "riksa-uji-hoist.md": {
@@ -582,18 +583,19 @@
     ]
   },
   "pompa-kompresor.md": {
-    "date": "2026-12-24",
+    "date": "2026-12-27",
     "changes": 10,
     "words": [
-      "serta→dan",
-      "meliputi→termasuk",
-      "tahapan→prosedur",
-      "sesuai→berdasarkan",
-      "semua→segenap",
+      "inspeksi→pengecekan",
       "dan→serta",
-      "bagian→elemen",
-      "dengan→secara",
-      "pemeriksaan→inspeksi"
+      "dipakai→dimanfaatkan",
+      "mencakup→meliputi",
+      "alat→perkakas",
+      "segenap→seluruh",
+      "peralatan→alat",
+      "tetapi→akan tetapi",
+      "secara→dengan cara",
+      "serta→dan"
     ]
   },
   "sistem-transmisi.md": {

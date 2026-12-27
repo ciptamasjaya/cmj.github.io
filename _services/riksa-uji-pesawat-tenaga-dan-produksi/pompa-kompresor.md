@@ -1,9 +1,9 @@
 ---
 layout: page/page--service-subcategory
 title: Pompa dan Kompresor
-description: Jasa riksa uji dan inspeksi K3 pompa dan kompresor profesional termasuk
-  kompresor udara, pompa sentrifugal, pompa submersible, dan industrial blower. Sertifikat
-  resmi Kementerian Ketenagakerjaan RI.
+description: Jasa riksa uji serta pengecekan K3 pompa serta kompresor profesional
+  termasuk kompresor udara, pompa sentrifugal, pompa submersible, serta industrial
+  blower. Sertifikat resmi Kementerian Ketenagakerjaan RI.
 permalink: "/layanan/riksa-uji-pesawat-tenaga-dan-produksi/pompa-kompresor/"
 category: Riksa Uji Pesawat Tenaga Dan Produksi
 sub_category: Pompa dan Kompresor
@@ -20,16 +20,17 @@ keywords: riksa uji pompa, riksa uji kompresor, inspeksi kompresor udara, inspek
   pompa sentrifugal, inspeksi blower, PJK3, sertifikasi K3
 intro:
   h1: Pompa dan Kompresor - Riksa Uji Peralatan Fluida Industri
-  para_1: Pompa serta kompresor adalah peralatan yang dipakai dalam rangka memindahkan
+  para_1: Pompa serta kompresor adalah peralatan yang dimanfaatkan dalam rangka memindahkan
     serta memampatkan fluida (cairan serta gas) dalam prosedur industri. Kategori
-    ini mencakup kompresor udara serta gas, pompa sentrifugal serta submersible, serta
+    ini meliputi kompresor udara serta gas, pompa sentrifugal serta submersible, serta
     industrial blower yang wajib menjalani riksa uji berkala berdasarkan Peraturan
     Menteri Ketenagakerjaan Nomor 38 Tahun 2016.
   para_2: PT. Cipta Mas Jaya sebagai PJK3 (Perusahaan Jasa Keselamatan serta Kesehatan
     Kerja) resmi daripada Kementerian Ketenagakerjaan RI menyediakan layanan riksa
     uji pompa serta kompresor yang komprehensif. Tim inspector bersertifikat kami
-    siap melaksanakan inspeksi on-site pada segenap Indonesia secara cara cara cara
-    alat testing terkalibrasi dalam rangka menjamin keselamatan operasional alat Anda.
+    siap melaksanakan inspeksi on-site pada seluruh Indonesia secara cara cara cara
+    perkakas testing terkalibrasi dalam rangka menjamin keselamatan operasional perkakas
+    Anda.
 layanan_pompa_kompresor:
   h2: Layanan Riksa Uji Pompa dan Kompresor
   para: Kami melayani riksa uji untuk berbagai jenis pompa dan kompresor sesuai kebutuhan
@@ -56,20 +57,20 @@ mengapa_penting:
   h2: Mengapa Riksa Uji Pompa dan Kompresor Penting?
   para: Pompa serta kompresor berfungsi terus-menerus dengan cara cara tekanan serta
     kecepatan tinggi yang memiliki risiko kegagalan mekanis. Kebocoran, getaran berlebih,
-    atau overheating dapat menyebabkan kerusakan peralatan serta kecelakaan kerja.
-    Riksa uji berkala memastikan seluruh elemen kritis seperti bearing, seal, impeller,
+    atau overheating dapat menyebabkan kerusakan alat serta kecelakaan kerja. Riksa
+    uji berkala memastikan seluruh elemen kritis seperti bearing, seal, impeller,
     serta safety valve berfungsi optimal. Inspeksi ini bukan hanya kewajiban legal
-    sesuai Permenaker No. 38 Tahun 2016, akan akan akan tetapi investasi keselamatan
+    sesuai Permenaker No. 38 Tahun 2016, akan akan akan akan tetapi investasi keselamatan
     yang melindungi nyawa pekerja serta aset perusahaan.
 proses:
   h2: Proses Riksa Uji Pompa dan Kompresor
-  para: Tim inspector kami datang ke lokasi Anda secara cara cara cara cara cara cara
-    cara peralatan testing seperti vibration analyzer, pressure gauge, flow meter,
-    serta thermal camera. Tahapan inspeksi meliputi inspeksi dokumen, inspeksi visual,
-    pengujian fungsi operasional, serta pengukuran parameter kinerja. Masing-masing
-    inspeksi didokumentasikan dalam laporan komprehensif serta dilengkapi sertifikat
+  para: Tim inspector kami datang ke lokasi Anda dengan cara cara cara cara cara cara
+    cara cara peralatan testing seperti vibration analyzer, pressure gauge, flow meter,
+    dan thermal camera. Tahapan inspeksi meliputi inspeksi dokumen, inspeksi visual,
+    pengujian fungsi operasional, dan pengukuran parameter kinerja. Masing-masing
+    inspeksi didokumentasikan dalam laporan komprehensif dan dilengkapi sertifikat
     kelayakan operasional yang berlaku 1 tahun.
-lastmod: '2026-12-24T09:40:35+0000'
+lastmod: '2026-12-27T09:40:28+0000'
 ---
 <!-- ========================================================================== -->
 <!-- CONTENT AREA - Block-Based -->
