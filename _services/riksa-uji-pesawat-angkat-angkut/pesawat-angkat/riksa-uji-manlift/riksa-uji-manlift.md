@@ -1,11 +1,11 @@
 ---
 layout: node/node--service
 title: Riksa Uji Manlift
-description: Riksa uji manlift adalah pemeriksaan dan pengujian keselamatan aerial
+description: Riksa uji manlift adalah pemeriksaan serta pengujian keselamatan aerial
   work platform oleh PJK3 resmi Kemenaker dalam rangka mendapatkan SIA/SILO/Suket
-  K3 daripada Disnaker. Layanan pemeriksaan K3 semua Indonesia.
-para_1: Riksa uji manlift adalah pengecekan dan pengujian kepada pesawat angkat jenis
-  manlift maupun aerial work platform sesuai secara cara cara Permenaker No. 8 Tahun
+  K3 daripada Disnaker. Layanan pemeriksaan K3 segenap Indonesia.
+para_1: Riksa uji manlift adalah pemeriksaan dan pengujian kepada pesawat angkat jenis
+  manlift atau aerial work platform sesuai secara cara cara Permenaker No. 8 Tahun
   2020 tentang Keselamatan dan Kesehatan Kerja Pesawat Angkat dan Pesawat Angkut.
 permalink: "/layanan/riksa-uji-pesawat-angkat-angkut/pesawat-angkat/riksa-uji-manlift/"
 category: Riksa Uji Pesawat Angkat Angkut
@@ -39,34 +39,34 @@ keywords: riksa uji manlift, jasa riksa uji manlift, inspeksi manlift, inspeksi 
 rating_id: riksa-uji-manlift
 custom_schema:
 - schema/schema--service-reviews.html
-lastmod: '2026-12-24T09:40:35+0000'
+lastmod: '2026-12-28T10:39:41+0000'
 intro:
   name: Layanan Riksa Uji Manlift Profesional
   para: PT. Cipta Mas Jaya menyediakan layanan riksa uji manlift secara cara cara
     cara cara inspector bersertifikat serta berpengalaman. Kami menjamin manlift serta
-    aerial work platform Anda mencukupi standar keselamatan dalam rangka operasional
-    yang aman pada proyek konstruksi, maintenance gedung, serta fasilitas industri.
+    aerial work platform Anda mencukupi kriteria keselamatan dalam rangka operasional
+    yang aman terhadap proyek konstruksi, maintenance gedung, serta fasilitas industri.
   subsections:
   - h3: Dasar Hukum dan Standar Keselamatan
-    para: Riksa uji manlift wajib dijalankan berdasarkan regulasi keselamatan kerja
+    para: Riksa uji manlift wajib dilakukan berdasarkan regulasi keselamatan kerja
       yang berlaku pada Indonesia dalam rangka melindungi pekerja dari risiko jatuh
       dan kecelakaan kerja pada ketinggian.
     subsections:
     - h4: Permenaker No. 8 Tahun 2020
       para: Peraturan Menteri Ketenagakerjaan tentang Keselamatan dan Kesehatan Kerja
         Pesawat Angkat dan Pesawat Angkut mewajibkan pengujian berkala dalam rangka
-        seluruh jenis manlift yang dioperasikan pada tempat kerja.
+        semua jenis manlift yang dioperasikan pada tempat kerja.
     - h4: Standar ANSI A92 dan SNI
-      para: Pengujian dilakukan mengacu terhadap standar internasional ANSI A92 dalam
+      para: Pengujian dilakukan mengacu terhadap kriteria internasional ANSI A92 dalam
         rangka Aerial Work Platforms dan Standar Nasional Indonesia (SNI) dalam rangka
         memverifikasi keselamatan optimal.
   - h3: Tim Inspector Bersertifikat
     para: Tim inspector kami memiliki sertifikat kompetensi daripada BNSP serta telah
-      berpengalaman dalam bidang inspeksi pesawat angkat mencakup beragam jenis manlift
-      dalam rangka proyek konstruksi, maintenance, serta industri.
+      berpengalaman dalam bidang pengecekan pesawat angkat mencakup beragam jenis
+      manlift dalam rangka proyek konstruksi, maintenance, serta industri.
   - h3: Cakupan Layanan Nasional
     para: Kami melayani riksa uji manlift kepada semua Indonesia. Tim kami siap datang
-      ke lokasi proyek maupun fasilitas Anda dalam rangka melakukan inspeksi on-site
+      ke lokasi proyek atau fasilitas Anda dalam rangka melakukan inspeksi on-site
       secara cara cara waktu yang fleksibel sesuai jadwal operasional.
 jenis_alat:
   name: Jenis Manlift yang Kami Layani
@@ -101,31 +101,31 @@ jenis_alat:
     kami untuk konsultasi lebih lanjut.
 komponen_inspeksi:
   name: Komponen Manlift yang Diperiksa
-  description: Pemeriksaan menyeluruh pada seluruh komponen keselamatan manlift dalam
-    rangka memverifikasi kelayakan operasi
+  description: Inspeksi menyeluruh pada semua komponen keselamatan manlift dalam rangka
+    memverifikasi kelayakan operasi
   items:
   - name: Boom dan Struktur
-    description: Inspeksi keadaan boom, sambungan, pin, keretakan, korosi, serta integritas
-      struktural seluruh rangka.
+    description: Pengecekan keadaan boom, sambungan, pin, keretakan, korosi, serta
+      integritas struktural seluruh rangka.
     icon: bi-box
   - name: Platform/Basket
-    description: Pemeriksaan keadaan platform kerja, railing, floor plate, gate, dan
+    description: Pemeriksaan keadaan platform kerja, railing, floor plate, gate, serta
       kapasitas beban platform.
     icon: bi-grid-3x3
   - name: Sistem Hidrolik
     description: Pengecekan silinder hidrolik, hose, fitting, pompa, serta kebocoran
-      oli kepada semua sistem.
+      oli pada semua sistem.
     icon: bi-droplet
   - name: Outrigger dan Stabilizer
-    description: Pengecekan fungsi outrigger, jack cylinder, pad, dan sistem leveling
+    description: Pengecekan fungsi outrigger, jack cylinder, pad, serta sistem leveling
       dalam rangka stabilitas unit.
     icon: bi-arrows-fullscreen
   - name: Sistem Kontrol
-    description: Pengujian fungsi kontrol ground serta platform, emergency stop, ambang
-      switch, serta sistem keselamatan.
+    description: Pengujian fungsi kontrol ground dan platform, emergency stop, ambang
+      switch, dan sistem keselamatan.
     icon: bi-toggles
   - name: Sistem Penggerak
-    description: Pemeriksaan engine, transmisi, steering, brake, dan sistem mobilitas
+    description: Inspeksi engine, transmisi, steering, brake, dan sistem mobilitas
       dalam rangka self-propelled unit.
     icon: bi-gear-fill
 proses_inspeksi:
