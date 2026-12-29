@@ -1,12 +1,12 @@
 ---
 layout: node/node--service
 title: Riksa Uji Hoist
-description: Riksa uji hoist adalah pengecekan serta pengujian keselamatan pesawat
-  angkat jenis hoist oleh PJK3 resmi Kemenaker dalam rangka mendapatkan SIA/SILO/Suket
-  K3 dari Disnaker. Layanan pengecekan K3 segenap Indonesia.
-para_1: Riksa uji hoist adalah pemeriksaan serta pengujian pada pesawat angkat jenis
-  hoist sesuai secara cara cara cara cara cara cara cara Permenaker No. 8 Tahun 2020
-  mengenai Keselamatan serta Kesehatan Kerja Pesawat Angkat serta Pesawat Angkut.
+description: Riksa uji hoist adalah pengecekan dan pengujian keselamatan pesawat angkat
+  jenis hoist oleh PJK3 resmi Kemenaker dalam rangka mendapatkan SIA/SILO/Suket K3
+  dari Disnaker. Layanan pengecekan K3 seluruh Indonesia.
+para_1: Riksa uji hoist adalah pemeriksaan serta pengujian terhadap pesawat angkat
+  jenis hoist sesuai secara cara cara cara cara cara cara cara Permenaker No. 8 Tahun
+  2020 tentang Keselamatan serta Kesehatan Kerja Pesawat Angkat serta Pesawat Angkut.
 permalink: "/layanan/riksa-uji-pesawat-angkat-angkut/pesawat-angkat/riksa-uji-hoist/"
 category: Riksa Uji Pesawat Angkat Angkut
 sub_category: Pesawat Angkat
@@ -41,33 +41,33 @@ keywords: riksa uji hoist, jasa riksa uji hoist, inspeksi hoist, inspeksi electr
 rating_id: riksa-uji-hoist
 custom_schema:
 - schema/schema--service-reviews.html
-lastmod: '2026-12-07T12:25:36+0000'
+lastmod: '2026-12-29T10:16:41+0000'
 intro:
   name: Layanan Riksa Uji Hoist Profesional
   para: PT. Cipta Mas Jaya menyediakan layanan riksa uji hoist secara cara cara cara
-    cara cara inspector bersertifikat dan berpengalaman. Kami menjamin hoist Anda
-    mencukupi acuan keselamatan yang ditetapkan oleh Kementerian Ketenagakerjaan RI
-    dalam rangka operasional yang aman dan legal.
+    cara cara inspector bersertifikat serta berpengalaman. Kami menjamin hoist Anda
+    memenuhi acuan keselamatan yang ditetapkan oleh Kementerian Ketenagakerjaan RI
+    dalam rangka operasional yang aman serta legal.
   subsections:
   - h3: Dasar Hukum dan Standar Keselamatan
     para: Riksa uji hoist wajib dilaksanakan berdasarkan regulasi keselamatan kerja
-      yang berlaku pada Indonesia dalam rangka melindungi pekerja dan aset perusahaan.
+      yang berlaku terhadap Indonesia dalam rangka melindungi pekerja dan aset perusahaan.
     subsections:
     - h4: Permenaker No. 8 Tahun 2020
       para: Peraturan Menteri Ketenagakerjaan perihal Keselamatan serta Kesehatan
         Kerja Pesawat Angkat serta Pesawat Angkut mewajibkan pengujian berkala dalam
-        rangka semua jenis hoist yang dioperasikan terhadap tempat kerja.
+        rangka segenap jenis hoist yang dioperasikan terhadap tempat kerja.
     - h4: Standar ASME dan SNI
       para: Pengujian dijalankan mengacu pada standar internasional ASME B30.16 dalam
-        rangka Overhead Hoists dan Standar Nasional Indonesia (SNI) dalam rangka memastikan
-        keselamatan optimal.
+        rangka Overhead Hoists serta Standar Nasional Indonesia (SNI) dalam rangka
+        memastikan keselamatan optimal.
   - h3: Tim Inspector Bersertifikat
-    para: Tim inspector kami mempunyai sertifikat kompetensi daripada BNSP dan telah
-      berpengalaman lebih daripada 10 tahun dalam bidang pengecekan pesawat angkat
-      mencakup bermacam-macam jenis hoist industri.
+    para: Tim inspector kami mempunyai sertifikat kompetensi dari BNSP dan telah berpengalaman
+      lebih dari 10 tahun dalam bidang pengecekan pesawat angkat mencakup bermacam-macam
+      jenis hoist industri.
   - h3: Cakupan Layanan Nasional
     para: Kami melayani riksa uji hoist pada segenap Indonesia, daripada Sabang sehingga
-      Merauke. Tim kami siap datang ke lokasi Anda dalam rangka menjalankan pemeriksaan
+      Merauke. Tim kami siap datang ke lokasi Anda dalam rangka menjalankan inspeksi
       on-site kapanpun dibutuhkan.
 jenis_alat:
   name: Jenis Hoist yang Kami Layani
@@ -102,32 +102,32 @@ jenis_alat:
     kami untuk konsultasi lebih lanjut.
 komponen_inspeksi:
   name: Komponen Hoist yang Diperiksa
-  description: Inspeksi menyeluruh terhadap seluruh komponen keselamatan hoist dalam
-    rangka memverifikasi kelayakan operasi
+  description: Inspeksi menyeluruh kepada seluruh komponen keselamatan hoist dalam
+    rangka memastikan kelayakan operasi
   items:
   - name: Hook dan Safety Latch
-    description: Inspeksi keadaan hook, pengukuran bukaan hook, keausan, deformasi,
+    description: Pengecekan keadaan hook, pengukuran bukaan hook, keausan, deformasi,
       serta fungsi safety latch pengaman.
     icon: bi-exclude
   - name: Wire Rope / Rantai
-    description: Inspeksi keadaan wire rope atau rantai termasuk keausan, putus kawat,
+    description: Inspeksi situasi wire rope atau rantai termasuk keausan, putus kawat,
       korosi, serta pelumasan.
     icon: bi-link
   - name: Drum dan Sheave
     description: Pengecekan kondisi drum penggulung, sheave (pulley), keausan alur,
-      serta keretakan.
+      dan keretakan.
     icon: bi-circle
   - name: Motor dan Gearbox
     description: Pengecekan motor penggerak, gearbox, kopling, serta sistem transmisi
-      dalam rangka memastikan performa optimal.
+      dalam rangka menjamin performa optimal.
     icon: bi-gear-fill
   - name: Sistem Rem
-    description: Pengujian fungsi rem utama serta rem darurat, pengecekan kampas rem
-      serta mekanisme pengereman.
+    description: Pengujian fungsi rem utama dan rem darurat, pengecekan kampas rem
+      dan mekanisme pengereman.
     icon: bi-sign-stop
   - name: Sistem Kontrol dan Limit Switch
-    description: Pemeriksaan panel kontrol, pendant, limit switch atas-bawah, dan
-      sistem keselamatan elektrikal.
+    description: Inspeksi panel kontrol, pendant, limit switch atas-bawah, dan sistem
+      keselamatan elektrikal.
     icon: bi-toggles
 proses_inspeksi:
   name: Proses Riksa Uji Hoist

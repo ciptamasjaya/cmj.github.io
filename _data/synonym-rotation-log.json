@@ -446,23 +446,24 @@
     ]
   },
   "riksa-uji-hoist.md": {
-    "date": "2026-12-07",
+    "date": "2026-12-29",
     "changes": 19,
     "words": [
-      "daripada→dari",
-      "dan→serta",
-      "dengan→secara",
-      "memenuhi→mencukupi",
-      "segenap→seluruh",
-      "menjamin→memverifikasi",
-      "Pemeriksaan→Inspeksi",
-      "Inspeksi→Pengecekan",
-      "batas→limit",
       "serta→dan",
-      "tentang→perihal",
-      "Acuan→Standar",
-      "dari→daripada",
-      "sampai→sehingga"
+      "segenap→seluruh",
+      "mengenai→tentang",
+      "pada→terhadap",
+      "dan→serta",
+      "mencukupi→memenuhi",
+      "terhadap→kepada",
+      "memverifikasi→memastikan",
+      "Inspeksi→Pengecekan",
+      "keadaan→situasi",
+      "memastikan→menjamin",
+      "Pemeriksaan→Inspeksi",
+      "semua→segenap",
+      "daripada→dari",
+      "pemeriksaan→inspeksi"
     ]
   },
   "riksa-uji-jib-crane.md": {
@@ -504,27 +505,24 @@
     ]
   },
   "riksa-uji-tower-crane.md": {
-    "date": "2026-12-12",
+    "date": "2026-12-29",
     "changes": 19,
     "words": [
-      "inspeksi→pengecekan",
-      "dari→daripada",
-      "secara→dengan cara",
-      "berdasarkan→sesuai",
       "serta→dan",
-      "kriteria→acuan",
-      "seluruh→semua",
+      "pengecekan→pemeriksaan",
+      "sesuai→berdasarkan",
+      "mengenai→tentang",
+      "mencukupi→memenuhi",
+      "acuan→standar",
+      "terhadap→kepada",
+      "komponen→bagian",
       "pada→terhadap",
-      "maupun→atau",
+      "termasuk→mencakup",
       "Pemeriksaan→Inspeksi",
       "dan→serta",
-      "menjamin→memverifikasi",
-      "Inspeksi→Pengecekan",
-      "sesuai→berdasarkan",
-      "segenap→seluruh",
-      "Kriteria→Acuan",
-      "memiliki→mempunyai",
-      "sehingga→hingga"
+      "berdasarkan→sesuai",
+      "tentang→perihal",
+      "dibutuhkan→diperlukan"
     ]
   },
   "riksa-uji-pesawat-tenaga-dan-produksi.md": {
@@ -587,19 +585,19 @@
     ]
   },
   "pompa-kompresor.md": {
-    "date": "2026-12-27",
+    "date": "2026-12-29",
     "changes": 10,
     "words": [
-      "inspeksi→pengecekan",
-      "dan→serta",
-      "dipakai→dimanfaatkan",
-      "mencakup→meliputi",
-      "alat→perkakas",
-      "segenap→seluruh",
-      "peralatan→alat",
-      "tetapi→akan tetapi",
+      "serta→dan",
+      "pengecekan→pemeriksaan",
+      "dimanfaatkan→digunakan",
+      "berdasarkan→sesuai",
       "secara→dengan cara",
-      "serta→dan"
+      "daripada→dari",
+      "Inspeksi→Pengecekan",
+      "memastikan→menjamin",
+      "dengan→secara",
+      "meliputi→termasuk"
     ]
   },
   "sistem-transmisi.md": {
